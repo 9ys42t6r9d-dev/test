@@ -1,0 +1,1285 @@
+<!doctype html>
+<html lang="ms">
+ <head><script>window["__codeletBootstrap__"]=JSON.parse('{"A":"A","B":"20261211-05-3067601","C":{"ABeeZee":"YADK31-VBBc,1","Abel":"YAHO2Ehol3g,0","Abhaya Libre":"YAFdJvwa-l0,0","Aboreto":"YAHO2CZDnoQ,0","Abril Fatface":"YACgEZbkUVE,0","Abyssinica SIL":"YAHO29O9IGY,0","Aclonica":"YAHO2OEKYj0,0","Acme":"YAHO2Gflqzo,0","Actor":"YAHO2N0IV_4,0","Adamina":"YAHO2Ko8ddg,0","Advent Pro":"YAFdJvNZdCk,0","Afacad":"YAHO2HaK_fU,0","Afacad Flux":"YAHO2DjbA6Y,0","Agrandir":"YAFdJpYuLss,0","Agrandir Grand":"YAFdJnQq22A,0","Aileron":"YAFdJn5d8s0,0","Akshar":"YAGWNF0jApg,0","akzidenz-grotesk":"YAFcfhwp99E,0","Alan Sans":"YAHO2E8Pb88,0","Alata":"YAD1aLikJo8,0","Albert Sans":"YAHO2HRfeh4,0","Aldrich":"YAHO2NEpWTc,0","Alef":"YAD0MH5y2MU,1","Alegreya":"YAFdJs07v-8,0","Alegreya Sans":"YAFdJvgJ5TU,0","Alegreya Sans SC":"YAFdJuaTEaM,0","Alegreya SC":"YACgEen8jXo,0","Aleo":"YAFdJg_txOU,0","Alex Brush":"YAE2gr0Mbng,0","Alexandria":"YAGVt-AWBcU,0","Alfa Slab One":"YACgEYS9sJU,0","Alice":"YALBszUSD-E,0","Alike":"YACgEdeqDWI,0","Alkatra":"YAGWNA_jqNw,0","Allerta Stencil":"YACgEYiNP_0,0","Allison":"YAG5KfE49h8,0","Allura":"YACgEap1YR0,0","Almarai":"YAFdJuZe0mI,0","Almendra":"YAHO2Dyhotk,0","Almendra Display":"YAHO2HoH-J8,0","Almendra SC":"YAHO2O5i9rk,0","Aloja":"YAD-bcxF3yc,0","Alumni Sans":"YAHO2DByoho,0","Alyamama":"YAHMLFefkMM,0","Amarante":"YAHO2O-l8Vk,0","Amaranth":"YACgEaBTFMQ,0","Amatic SC":"YACgEbSBm0k,0","Amiri":"YAEWgjWFb1M,0","Amiri Quran":"YAHO2Enz6cg,0","Amita":"YADK309xYYo,1","Amoresa":"YAGL3qRU9qw,0","Andika":"YACkoFAye4w,0","Anek Bangla":"YAGVuloYrvI,0","Anek Devanagari":"YAGWNHskAzA,0","Anek Gujarati":"YAHO2NTD_LM,0","Anek Kannada":"YAHO2OWDMDs,0","Anek Latin":"YAHO2C6lVnU,0","Anek Malayalam":"YAHO2JwdTAg,0","Anek Tamil":"YAHO2MNCm1k,0","Anek Telugu":"YAHO2KVu8lI,0","Angelina":"YAEl5FGU3WA,0","Angsana New":"YAFcflTHDNQ,0","Aniyah":"YAEl5JTmEjA,0","Anonymous Pro":"YACgEV9owk4,0","Anta":"YAHO2ImqwZE,0","Antic":"YACgEeT8btw,0","Antic Didone":"YADK37j5kj0,0","Antic Slab":"YAHO2HJeTP0,0","Anton":"YACgEcYqQ-A,0","Antonio":"YAFdJjZxcpY,0","Anuphan":"YAHO2IhZ4E0,0","Anybody":"YAHO2MTsics,0","Aptos":"YAGi2jFvvq4,1","Arapey":"YADK32AK2Uk,1","Arbutus Slab":"YADK3z8rjvs,0","Architects Daughter":"YACgEc9BFCs,0","Archive":"YAD0s3O1iG4,1","Archivo":"YAHO2-t-jNE,0","Archivo Black":"YACgEZulLoA,0","Archivo Narrow":"YACgEa-oJH8,0","Aref Ruqaa":"YAHO2NMqGdM,0","Arial":"YAGyDvJ_4Ts,0","Arial Nova":"YAFcflVm6HM,0","Arima":"YAHMLEO2aZY,0","Arimo":"YACgEZ1cb1Q,0","Arsenal":"YADK3_DWcOc,0","Arsenal SC":"YAHO2BfKrb0,0","Arvo":"YACgEf17hXM,0","Asap":"YAFdJr0OaFw,0","Asap Condensed":"YAD1fmY3NpE,0","Assistant":"YAFdtfahXt8,0","Asul":"YAHO2ADJIM8,0","Athiti":"YAFdJnV1R9U,0","Atkinson Hyperlegible":"YAFge7Z-F6s,0","Atkinson Hyperlegible Mono":"YAHO2IygCXM,0","Atkinson Hyperlegible Next":"YAHO2IeQVB0,0","Audiowide":"YAHO2MsoafU,0","Avenir":"YAFcfmNq6UY,0","Average":"YAHO2OL2sMo,0","Averia Sans Libre":"YAHO2FMNpcg,0","Azeret Mono":"YAHO2EIdDP0,0","B612":"YAD1b-1Hfc8,0","B612 Mono":"YAHO2LNcFvw,0","Bacasime Antique":"YAHO2JjJq4o,0","Bad Script":"YADK31ojH6A,1","Bagel Fat One":"YAFyG3A11Bw,0","Bai Jamjuree":"YAFdJjI5olU,0","Ballet":"YAGXhJ7-dYY,0","Baloo":"YADK30bC6HQ,0","Baloo 2":"YAHO2IcQUcM,0","Baloo Bhai 2":"YAHO2IFnsSQ,0","Baloo Bhaijaan 2":"YAHO2NwTj3Y,0","Baloo Chettan 2":"YAHO2M8yj2k,0","Baloo Da 2":"YAHO2LicHPY,0","Baloo Paaji 2":"YAHO2NEYVDY,0","Baloo Tamma 2":"YAHO2H3zy38,0","Baloo Tammudu 2":"YAHO2C-A3qY,0","Baloo Thambi 2":"YAHO2FzxyTU,0","Balsamiq Sans":"YAE3C_w4eo8,0","Bangers":"YAD5qTdjGKo,1","Barlow":"YAFdJsyuOPM,1","Barlow Bold":"YALBs4gwU0s,0","Barlow Condensed":"YAFdJljEuFc,0","Barlow Medium":"YALBs6uSPpE,0","Barlow Semi Condensed":"YAFdJu55qXI,0","Barriecito":"YAD1aV94Z2M,0","Baskervville":"YAHO2JTYNKo,0","Battambang":"YADK3-j4zUg,0","Be Vietnam":"YAFdJvSWHmc,0","Beau Rivage":"YAHO2NDDGu0,0","Bebas Neue":"YACgESME5ew,0","Beiruti":"YAHO2IitP6U,0","Belanosima":"YAHO2KW8vyU,0","Bellefair":"YADSJ8TFXwA,0","Belleza":"YADK3w_fTc4,0","Bellota":"YAFyL9intks,0","Bellota Text":"YAHO2JzigLo,0","BenchNine":"YAHO2Gl7yMc,0","Bentham":"YADK3_BbjXo,0","Berkshire Swash":"YACgEa7uPMI,0","Besley":"YAHO2BTXWYc,0","Beth Ellen":"YAD1b5m4a2U,0","Bevan":"YACkoDaMIbc,0","Big Shoulders Display":"YAFdJs8L2aw,0","Bigelow Rules":"YAHO2MlNaZY,0","Bimbo":"YAEp7btoYbY,0","BioRhyme":"YAHO2OnVvkA,0","Birthstone":"YAGXhLyeE6I,0","Biryani":"YAFdtZ_PRAs,0","Bitter":"YACkoOF0Xck,0","BIZ UDGothic":"YAGWYxz5UoM,0","BIZ UDMincho":"YAGWY9burvA,0","BIZ UDPGothic":"YAGWY3VAK4Q,0","BIZ UDPMincho":"YAGWY4zRPLo,0","Black Mango":"YAFdJkJYP7I,1","Black Ops One":"YACgEaY4FIU,0","Blanka":"YAEU7hcr-Pk,0","Blinker":"YAFdJoBYX9o,0","Blushes":"YADiBs44Uz0,0","Bobby Jones Soft":"YAEDY0HKiGw,0","Bodoni Moda":"YAHO2C7VUJE,0","Body Grotesque":"YAEp1DvuoSs,0","Bokor":"YADK30gmOSg,0","Boldonse":"YAHXbGMR2YM,0","Boogaloo":"YAHO2MTwH5g,0","Borel":"YAFyL1DOvfo,0","Bowlby One":"YAHO2EunPos,0","Bowlby One SC":"YAHO2J38FUs,0","Bpmf Iansui":"YAHO2HzxWDU,0","Braah One":"YAHO2Ag4_wQ,0","Brake":"YAECFhPpDI8,0","Brand":"YADZ-dSOFFE,0","Breathing":"YAEl409VGBQ,0","Bree Serif":"YACkoD1yZN0,0","Bricolage Grotesque":"YAFyMcdwzpc,0","Bricolage Grotesque Condensed":"YAFyMaVjTlw,0","Brightwall":"YAEl49DnZBU,0","Bristol":"YALBs9Vu0BU,0","Brittany":"YAEEKFXsRzg,0","Broadway":"YAFcf5iWUiA,0","Browallia New":"YAFcf0GWFlE,0","Bruno Ace SC":"YAHO2BP7y3k,0","Brygada 1918":"YAHO2OQEF2o,0","Bubblegum Sans":"YAHO2JdFc_U,0","Buffalo":"YADcrgBnGlo,0","Bugaki":"YAEqenDlk44,0","Bungee":"YALBszL9wLA,0","Bungee Inline":"YAHO2EPmb2w,0","Bungee Outline":"YALBsyhE_6k,0","Bungee Shade":"YACkoPYyrRk,0","Cabin":"YAFdJnEgsb0,0","Cabin Condensed":"YAHO2F-FVVw,0","Cabin Sketch":"YACgEaiEVy4,0","Cairo":"YAFdtXpDzlQ,0","Cal Sans":"YAHO2GqQss4,0","Caladea":"YAD1hHx0kVU,0","Calibri":"YAFcfhdOoGk,0","Calistoga":"YAD1aIFxe3I,1","Cambria":"YAFcfgNlM2Y,0","Candal":"YADK319F0Xc,0","Cantarell":"YAHO2LSCGX4,0","Canva Sans":"YAFdJjTk5UU,1","Canva Sans Display":"YAFTjyMT8Hc,0","Caprasimo":"YAHO2PYTkbo,0","Capriola":"YALBs4liG7k,0","Cardo":"YACkoGIT9qo,0","Carlito":"YACkoIZXsrc,0","Carter One":"YACgEZJ1Flw,0","Cascadia Code":"YAHO2TBzHlE,0","Cascadia Mono":"YAHO2QKvf6g,0","Castoro":"YAHO2cDcmVM,0","Catamaran":"YAFdJhPTLAc,0","Catchy Mager":"YAEZxhW1Plk,0","Caudex":"YADK327k3k8,1","Caveat":"YALBs2ploWQ,0","Caveat Brush":"YALBs8ZVRhw,0","Cedarville Cursive":"YAHO2UrHGFQ,0","Centaur":"YAFcfszVxfs,0","Century Gothic Paneuropean":"YAFcfhkwO-0,0","Chakra Petch":"YAD1fCkY3IQ,0","Changa":"YAFdJtbG8fw,0","Changa One":"YAHO2WdsbtM,0","Chango":"YADK37RW0po,0","Charis SIL":"YAGvf-G3GGU,0","Charm":"YAD1b_s4o-w,0","Charmonman":"YAD1fCaJmZs,0","Chelsea Market":"YAHO2UOd5sY,0","Cheque":"YAD0tK8KtxA,1","Cherry Bomb One":"YAFyMfi5fyQ,0","Cherry Swash":"YAHO2RnHe3o,0","Chewy":"YACgEZfALnA,0","Chicle":"YAHO2UnyOT8,0","Chiron GoRound TC":"YAHO2Vkw-3A,0","Chiron Sung HK":"YAHO2_D-7a0,0","Chivo":"YAHO2WvGfDs,0","Chivo Mono":"YAHO2Qd3y5g,0","Chocolate Classical Sans":"YAHO2Rxoh6A,0","Chonburi":"YALBsz_RTwU,0","Chunk Five":"YACkoBhm29U,0","Cinzel":"YACgEeV8bIQ,0","Cinzel Decorative":"YAEe9XbWpNs,0","Circe":"YAEw10H5958,0","Clear Sans":"YAFdJoLIdPI,0","Climate Crisis":"YAFdJnbiwgQ,0","Coco Gothic":"YAFdJqkJIt4,0","Cocomat Pro":"YAFdJu9rg-E,0","Coiny":"YACkoOrpjtg,0","Comfortaa":"YAFdJoWmhxU,0","Comforter":"YAGXhFz72M8,0","Comic Neue":"YAHO2VMiyZo,0","Comic Relief":"YADK32V4Gr8,0","Comic Sans MS":"YAFcfvtOAUY,1","Coming Soon":"YACgEQDqBLk,0","Commissioner":"YAHO2RRI-KE,0","Concert One":"YAFyG1vOkaw,0","Consolas":"YAFcfu6YYdE,0","Contrail One":"YADK33NtWOE,0","Cookie":"YAHO2TxA9Mk,0","Cooper Hewitt":"YAFdJsxY6B0,0","Corben":"YADK3waYnkQ,2","Cordia New":"YAFcf2VdcIk,0","Corinthia":"YAHO2ZMyhxw,0","Cormorant Garamond":"YAFdJhX-538,0","Cormorant Infant":"YAHO2cgbXjc,0","Cormorant SC":"YAFdJg7KuRM,0","Cormorant Unicase":"YAHO2b4ohVo,0","Cormorant Upright":"YAHO2ZEBi5c,0","Courgette":"YACgEU5nS9M,0","Courier New":"YAGzXiGs0_8,0","Courier Prime":"YAD1aFjegN8,0","Cousine":"YADK35VyDYU,0","Coustard":"YACgEeRz73o,0","Covered By Your Grace":"YAHO2drjx38,0","Crafty Girls":"YACgEemOVuc,0","Crete Round":"YAHO2Uu9SvI,0","Crimson Pro":"YAFdJsEGkW0,0","Crimson Roman":"YADK387tv24,0","Crimson Text":"YAHO2RsfBzg,0","Cuprum":"YACkoB3fESg,0","Cutive":"YADK334gwRI,0","Cutive Mono":"YAHO2cov6H4,0","Damion":"YAHO2SxDErM,0","Dancing Script":"YALBs2pfuW0,0","Darker Grotesque":"YAD1acp_tgc,1","David Libre":"YAFdJop2L90,0","DejaVu Sans":"YAFdtfpl0Yc,0","DejaVu Serif":"YACkoC_IHiw,0","Dekko":"YAFD6cTcCEs,0","Delicious Handrawn":"YAHO2RqMGTU,0","Delius":"YAHO2f1B8B4,0","Delius Swash Caps":"YAHO2WPu2lU,0","DG Jory":"YAEXhtBgbfE,0","Dhurjati":"YAHO2RElIME,0","Didact Gothic":"YALBs-mIj2o,0","DM Mono":"YAHO2SGpw0w,0","DM Sans":"YAD1aU3sLnI,0","DM Serif Display":"YAD1aYG82rc,0","Domine":"YAHO2bbCOA4,0","Dongle":"YAGXDU1dmuc,0","Doppio One":"YAHO2ckhWaI,0","Dosis":"YAFdte3F-n0,1","DotGothic16":"YAHO2fxQNHM,0","Doto":"YAHO2bLMEBw,0","Droid Arabic Naskh":"YACkoKkaqXA,0","Droid Serif":"YACgEdYQidM,0","DynaPuff":"YAFyMRnxBDs,0","East Sea Dokdo":"YAHO2V39uyM,0","Eater":"YAHO2VpLF0c,0","EB Garamond":"YAFdJtfMD6Y,0","Economica":"YACgEeIOo5w,0","Eczar":"YAFdJrnVElk,0","Edo":"YADoUIDNzaE,1","Edu NSW ACT Cursive":"YAHO2UbwD8o,0","Edu NSW ACT Foundation":"YAHO2dtMu3s,0","Edu SA Beginner":"YAHO2bMcrTo,0","El Messiri":"YAFdJoZarj8,0","Electrolize":"YAHO2RdxxhE,0","Elsie":"YAHO2XlmbCo,0","Elsie Swash Caps":"YAHO2f3HqSk,0","Emilys Candy":"YAHO2f66bXU,0","Encode Sans":"YAHO2R-vLyo,0","Encode Sans Condensed":"YAHO2RQWhbg,0","Enriqueta":"YAHO2dWZ1aw,0","Ephesis":"YAHO2X09ADU,0","Epilogue":"YAHO2WWHRqI,0","Euphoria Script":"YACgETQVYsU,0","Exo":"YAHO2c15ncY,0","Exo 2":"YAFdJor4M6A,1","Faculty Glyphic":"YAHO2ZuH1NQ,0","Fahkwang":"YAFdJp0SJos,0","Familjen Grotesk":"YAHO2ZriIzU,0","Fauna One":"YAHO2Y8x8zg,0","Faustina":"YAFdJnqy8Oc,0","feather":"YAFdJjALMPk,0","Federant":"YAHO2Sm3e5U,0","Federo":"YAHO2Qddzjs,0","Figtree":"YAHO2b-mV7A,0","Fineday One":"YAGL4NInV3I,0","Finger Paint":"YADK3wExL94,0","Fiona":"YADZ-SyDzvE,0","Fira Code":"YAFdJsxBlTg,0","Fira Mono":"YAHO2bTKfjg,0","Fira Sans":"YAFdJnJKOPE,0","Fira Sans Condensed":"YAHMLJN-FcA,0","Fira Sans Extra Condensed":"YAHMLGqUb6Q,0","Fjalla One":"YAHO2VMyTKw,0","Flatory Sans":"YAFdJu8zau4,0","Fondamento":"YAHO2X_okmA,0","Forum":"YACgEcnnqB4,0","Fragment Mono":"YAHO2ZlYXZc,0","Francois One":"YADK3zbC6RM,0","Frank Ruhl Libre":"YAFdJiGIKxQ,0","Fraunces":"YAFdJpU7Kkk,0","Freckle Face":"YALBszwFbJg,0","Fredoka":"YACgEZml080,0","Freehand":"YACkoAZmUSg,0","Frutiger":"YAFcf7IGSfk,0","Fugaz One":"YAHO2f5L5K0,0","Funnel Display":"YAHO2TmVuEs,0","Funnel Sans":"YAHO2R0FK5U,0","Fustat":"YAHO2T3GiVA,0","Futura":"YAFcfgcNhWk,3","Fuzzy Bubbles":"YAHO2esgHd8,0","Gabarito":"YAHO2cD3JmI,0","Gaegu":"YAFdJj615Ls,0","Gagalin":"YADXXHvpRIU,0","Galada":"YADK3wqE73U,0","Galindo":"YAHO2S3CmTw,0","Gamja Flower":"YADK39n_eyc,0","Gantari":"YAHO2WveuBo,0","Garamond":"YAFcfhlhK9c,0","Garet":"YAFdJi-0PQg,0","Garuda":"YACkoNvcDv8,0","Gasoek One":"YAFyMaznfGo,0","Geist":"YAHO2SfKS30,0","Geist Mono":"YAHO2XOe8v8,0","Gelasio":"YAHO2e426-k,0","Gemunu Libre":"YAFdtdYK3Uc,0","Gentium Book Plus":"YAHO2b-adyU,0","Gentium Plus":"YAGvf3_u0_Q,0","Geologica":"YAHMLpZ3y5c,0","Geom":"YAHMLFz7unQ,0","Georama":"YAHO21l9KR8,0","Georgia":"YAGzXkO0pEM,0","GFS Didot":"YADK39vXpyU,0","Gidole":"YAErQqMI9Kg,1","Gilam":"YAFdJrw7Quc,0","Gilda Display":"YADK34sD2QM,0","Gill Sans":"YAFcfnt9wqI,0","Gilroy":"YAFcf0f10mQ,0","Gistesy":"YAEEKKQrAAg,0","Glacial Indifference":"YACgETiWKS8,0","Gloock":"YAHO2WVhd0Q,0","Gloria Hallelujah":"YALBs50JjRs,0","Gluten":"YAFyLzqK4oo,0","Gochi Hand":"YACgEWWPgRQ,0","Gogol":"YAEw1oJoCwQ,0","Golden Hopes":"YAHNdVsGdn0,0","Goldman":"YAHO2TATES8,0","Golos Text":"YAHO2QlqAQk,0","Google Sans":"YAHO2dYZ4Uw,0","Google Sans Code":"YAHO2XdQwlA,0","Google Sans Flex":"YAHO2e8mtck,0","Gordita":"YAFdJpAlwLA,0","Gotham":"YAFcfr0ZwUA,0","Gotu":"YAEZNa_UrWs,0","Goudy Bookletter 1911":"YAHO2X7CqQQ,0","Gowun Batang":"YAGXDQtk-ic,0","Gowun Dodum":"YAGXDZ921io,0","Graduate":"YACgEajwz7Y,0","Grand Hotel":"YACgEckzDrA,0","Grandstander":"YAHO2bN2hd8,0","Gravitas One":"YAHO2WtqHRw,0","Great Vibes":"YACgEX27qLg,0","Grenze":"YAFdJpFWOZM,0","Grenze Gotisch":"YAHO2fI_o94,0","Grown":"YAEl5IIy1c8,0","Gruppo":"YACgEbcz8MU,0","Gudea":"YAHO2WlVs30,0","Gugi":"YADK3-knzio,0","Gulzar":"YAGVtpAkEYw,0","Gveret Levin":"YADK3wFShto,0","Gwendolyn":"YAHO2TGp7Xg,0","Hachi Maru Pop":"YAFyMVr-05w,0","Hahmlet":"YAGXDTqs4Ac,0","Hammersmith One":"YACgEWNFnT4,0","Handjet":"YAFw4weEZdg,0","Handlee":"YAHO2U9C-xI,0","Hanken Grotesk":"YAHO2VB9G0I,0","Happy Monkey":"YAHO2VzXrVc,0","Heebo":"YAFdJqqaebw,0","Helvetica":"YAFcf7zkXN0,0","Helvetica Now":"YAFcf6CtJfI,0","Helvetica Now Display":"YAFcfyB4XC8,0","Helvetica Now Display Condensed":"YAFcfy4t-Go,0","Henny Penny":"YAHO2dlXoyw,0","Hepta Slab":"YAHO2TWtyXA,0","Herr Von Muellerhoff":"YADK37NZji8,0","Hi Melody":"YADK39t6bXA,0","Hind Guntur":"YAFdJq1FbIc,0","Hind Madurai":"YAFdJtsMgQk,0","Hind Siliguri":"YAFdJodBWQk,0","Hind Vadodara":"YAFdJrnuAas,0","HK Grotesk":"YAFdJsjyMsM,0","Homemade Apple":"YADK3zBTjLs,0","Horizon":"YADrvjt3J6s,0","Host Grotesk":"YAHO2VztvdY,0","Hubot Sans":"YAHO2cDVt0E,0","Huninn":"YAHO2dG1YxU,0","Hurricane":"YAHO2axoqCo,0","Iansui":"YAHO2UA-BY4,0","Ibarra Real Nova":"YAD1aDS1Jq8,0","IBM Plex Mono":"YAFdJkmvhGI,0","IBM Plex Sans":"YAFdJgT0SHI,0","IBM Plex Sans Arabic":"YAGVuEYCNg0,1","IBM Plex Sans Condensed":"YAFdJrPBof8,0","IBM Plex Sans Hebrew":"YAFdtZtABpQ,0","IBM Plex Sans JP":"YAGWY6rvaqo,0","IBM Plex Sans KR":"YAGXDbUrwEo,0","IBM Plex Sans Thai":"YAFdJkdZC28,0","IBM Plex Sans Thai Looped":"YAFdJui2sXU,0","IBM Plex Serif":"YAFdJt16xgA,0","IM Fell DW Pica SC":"YAHO2VYhfJk,0","IM Fell English":"YAHO2QB0QVo,0","IM Fell English SC":"YACgERmrc6I,0","IM Fell French Canon":"YAHO2bMvABs,0","IM Fell Great Primer":"YAHO2S22ZHY,0","Imbue":"YAGjgA104ww,0","Impact":"YAFcfnjI7Vk,0","Imperial Script":"YAHO2bXM53E,0","Inclusive Sans":"YAGzRvSP2H0,0","Inconsolata":"YAHO2SpO-5g,0","Indie Flower":"YAHO2aaUih8,0","Inknut Antiqua":"YAFdJgvDgBQ,0","Inria Sans":"YAHO2WaGA6A,0","Inria Serif":"YAD1aHa0r9w,0","Instrument Sans":"YAHO2bKyaSQ,0","Instrument Serif":"YAHFeOnZNEk,0","Intel One Mono":"YAHO2RYNRUQ,0","Inter":"YAFdJvSyp_k,3","Inter Tight":"YAHO2Wv04Hw,0","Isabella":"YADK34Ssw3U,0","Istok Web":"YAHO2XNFLkI,0","Italiana":"YAHO2Toik_w,0","Italianno":"YADK33wZXP4,1","ITC Bauhaus":"YAFcfpZDFTo,0","ITC Edwardian Script":"YAFcfknkruY,0","Itim":"YAE0Z3ly4AQ,0","JA Jayagiri Sans":"YAEaXF9noCA,0","Jacques Francois":"YAHO2a5g66Q,0","Jersey 10":"YAHO2QXCPBA,0","Jersey 25":"YAHO2b0HdSo,0","JetBrains Mono":"YAFdJksXcAk,0","Jockey One":"YAHO2Y2K0vw,0","Jolly Lodger":"YAHO2U5HCA0,0","Josefin Sans":"YAFdJjvw9Ps,0","Josefin Slab":"YACgEQmaEIc,0","Jost":"YAHO2TSelXg,0","Jua":"YADK3-gZSDU,0","Juana":"YAFcf33XhFs,0","Judson":"YAHO2Te3_As,0","Julius Sans One":"YACgET-7cBI,0","Jura":"YAFdJmtyccY,0","Just Another Hand":"YADK38DBZt4,0","K2D":"YAFdJm3q9Nw,0","Kadwa":"YALBswebFy8,0","Kaisei Decol":"YAGWY5xJxfk,0","Kalam":"YAFdJrEg2ic,0","Kalnia":"YAHO2ZebSDE,0","Kanit":"YAHO2TvSf7E,0","Kantumruy Pro":"YAHO2SVqwqY,0","Karantina":"YAHO2TVXfmM,0","Karla":"YAHO2V2NSXM,0","Karma":"YAFdJmoOipQ,0","Katibeh":"YADK3wOhNm4,0","Kaushan Script":"YACgEbGmrJs,0","Kavoon":"YACkoB-QZHk,0","Kelvinch":"YACkoM_Jp_Y,0","KG Primary Penmanship":"YAEgD4_ouE0,0","Khand":"YAFdJm18w3g,0","Khula":"YAFdJvaOkWI,0","Kings":"YAGXhOUUb08,0","Kiona":"YAFdJjM0rlo,0","Kirang Haerang":"YADK4IdwQKk,0","Kiwi Maru":"YAFdJmm1njU,0","Klee One":"YAHO2dadxts,0","Knewave":"YACgEYSBEEA,0","Kodchasan":"YAFdJmfmzeo,0","KoHo":"YAFdJtiSB4o,0","Kosugi Maru":"YAEhL82apSM,0","Koulen":"YADK4FkTz38,0","Kreon":"YAHO2b-Z620,0","Kristi":"YAHO2bHz8po,0","Krona One":"YAHO2byEKN4,0","Krub":"YAFdJl9ACwk,0","Kufam":"YAGVuJN9X7k,0","Kulim Park":"YAHO2VNx1jc,0","Kumar One":"YACkoN1uFxU,0","Kumbh Sans":"YAHO2UjzjpM,0","Kurale":"YALBs5VPPnQ,0","La Belle Aurore":"YAHO2QKdLHU,0","Lalezar":"YACkoB188Y0,0","Lancelot":"YADK4HPrVfg,0","Larken":"YAFcf6WCo2Q,0","Lateef":"YADSJ_Lazxc,0","Lato":"YAFdJuFCnaw,0","Lavishly Yours":"YAHO2elOJbg,0","LazyDog":"YAEK94THsCY,1","League Gothic":"YACgEZ1OEPI,0","League Script":"YADK4CfGWMI,0","League Spartan":"YACgEcnJpjs,0","Leckerli One":"YAGX4ddZAAg,0","Leelawadee":"YAFcf4DBkxw,0","Lekton":"YADK4E-9KQw,0","Lemonada":"YAFdtQVfQCk,0","Lexend":"YAHO2SCkHoU,0","Lexend Deca":"YAD9UdTHECk,0","Lexend Exa":"YAD9UUZHL7I,0","Lexend Giga":"YAD9UYAqrOc,0","Lexend Mega":"YAD9UdrjgZw,0","Lexend Peta":"YAD9UbAW09Y,0","Lexend Zetta":"YAD9UYrErMw,0","Liberation Sans":"YACkoCpVbHs,0","Libertinus Sans":"YAHMLfZwtOs,0","Libre Baskerville":"YACgEUFdPdA,0","Libre Bodoni":"YAHO2fbN094,0","Libre Caslon Display":"YAHO2XhLmt0,0","Libre Caslon Text":"YAHO2USylHk,0","Libre Franklin":"YAFdJr3SNlU,1","Lilita One":"YACgEblklxo,0","Lily Script One":"YAHO2RnaFo4,0","Limelight":"YACgEUpkTXE,0","LINE Seed JP":"YAHO2d8yXa4,0","Linux Biolinum":"YADK4B_QrlA,0","Liter":"YAHO2YURdVc,0","Literata":"YAD1b0SpOHQ,0","Literaturnaya":"YAEw2PHBjL0,0","Livvic":"YAFdJiLU_Ko,0","Lobster":"YAD8SnSjSFI,0","Lobster Two":"YACgEesdoec,0","Londrina Outline":"YAHO2QviqUw,0","Londrina Solid":"YAFdJnyMeQE,0","Long Cang":"YAD1bzoN9BU,0","Lora":"YACgEXvxf8Q,0","Loubag":"YAFdJsttDqg,0","Love Ya Like A Sister":"YAHO2WqclmE,0","Lovelace Text":"YAEp6DuM3Gw,0","Lovelo":"YAD0xLc7TF0,2","Lucida Console":"YAFcfpZCfh8,0","Luckiest Guy":"YADK4PnlFRs,0","LUNA":"YAFdJjfspwQ,1","Lusitana":"YAHO2SveFfM,0","Lustria":"YACgEUrhTw0,0","Luxurious Script":"YAGXhP81m8s,0","LXGW WenKai TC":"YAHO2ehQ5_o,0","M PLUS 1p":"YAHO2fozO7I,0","M PLUS 2":"YAHO2RUGZcQ,0","Ma Shan Zheng":"YAD1b3yES34,0","Mada":"YAFd-HxC1Y0,0","Madani Arabic":"YAEQfslWO5M,0","Maitree":"YAFdJh4v5pY,0","Mak":"YAD86c73d74,1","Mali":"YAFdJh7OuNE,0","Malibu":"YAE7QuLMuxY,1","Mangal":"YAFcf3pCl6E,0","Manjari":"YAFdJnJADb0,1","Manrope":"YAHO2b2feC4,0","Mansalva":"YAD1aZCCYU8,1","Manuale":"YAHO2XO6VM0,0","Manufacturing Consent":"YAHO2Tdy8YQ,0","Marcellus":"YADK4L2nGbg,0","Marcellus SC":"YAHO2Ulc7BI,0","Marck Script":"YALBs9DBETo,0","Marhey":"YAGVt3FsiJE,0","Marmelad":"YADK4OUTPc8,0","Martel":"YAFdtY7FRH8,1","Martel Sans":"YAFdJnFZE_o,0","Martian Mono":"YAHO2YhUMkk,0","Mate":"YAHO2eaPuMk,0","Maven Pro":"YAFdJgCyb_c,0","Mea Culpa":"YAHO2UQx4WU,0","Meddon":"YAHO2aB_4XY,0","MedievalSharp":"YAHO2XoH9qQ,0","Megrim":"YACgEQu0pLY,0","Meiryo":"YAGmJPEz0BM,0","Meow Script":"YAF8uV0E3xY,0","Merienda":"YAGXhISLJkY,0","Merriweather":"YACgEXvHxxs,0","Merriweather Sans":"YAFdJorZgto,1","Metal Mania":"YAHO2RakMsk,0","Metamorphous":"YAHO2VZfQ20,0","Metropolis":"YAD02dnyUJ4,1","Michroma":"YADK4IYX8vY,0","Miriam Libre":"YADK4A2U8KA,0","Mitr":"YAFdJh-DKf0,0","Mochiy Pop One":"YAGWZBVNvyY,0","Mochiy Pop P One":"YAGWZBS1GaM,0","Modak":"YALBs_cEz8M,0","Moderustic":"YAHO2QC4F-w,0","Mogra":"YACkoLlIQu0,0","Mohave":"YAHO2a-kB9g,0","Molengo":"YAHO2au4z60,0","Momo Trust Display":"YAHO2VHbyeI,0","Momo Trust Sans":"YAHO2WLKNS0,0","Mona Sans":"YAHO2XGz2BM,0","Monda":"YADK34lACd0,1","Monoton":"YALBs_hWWG8,0","Monotype Corsiva":"YAF3uXdINS0,0","Monsieur La Doulaise":"YAHO2ZDmLzM,0","Mont":"YAFdJgul-2U,0","Montserrat":"YAFdtQi73Xs,0","Montserrat Alternates":"YAHO2d5URdI,0","Monument":"YAFdJgp7PFE,0","Mooli":"YAHO2QudnvU,0","More Sugar":"YAFdJkVWBPo,1","Moul":"YADK4IOwXpw,0","Moulpali":"YAHO2ewDzak,0","Mountains of Christmas":"YAHO2f6R-YA,0","Mouse Memoirs":"YAHO2U4xqg4,0","Mozilla Headline":"YAHO2ZZLh-k,0","Mozilla Text":"YAHO2flTtTk,0","Mr Dafoe":"YACgEbw4BXM,0","Mr De Haviland":"YAHO2YqNgno,0","Mrs Saint Delafield":"YAHO2Tnt53k,0","Ms Madi":"YAHO2SBc4rI,0","Mukta":"YAFdJjsZaSM,0","Mukta Mahee":"YAFdtVEME6c,0","Muli":"YAFdtZAC0Mk,0","Mulish":"YAHO28rytyw,0","Muller":"YAFdJriKtFM,0","Murecho":"YAGWYzPEkmw,0","Mystery Quest":"YAHO2adS7-8,0","Namdhinggo":"YAHO2_-Wc-4,0","Nanum Myeongjo":"YAFdJqiu4VY,0","Nanum Square":"YAFdJscCTpk,0","Nefelibata Script":"YAEtfp7Szdc,0","Neo Sans":"YAGLy7r9bRw,0","Neucha":"YAEkTBQffFg,0","Neue Machina":"YAFdJl3zAt0,0","Neue Montreal":"YAFdJqX996o,0","Neuton":"YAFdtcDBvdA,0","New Icon Script":"YAGLy38gVoc,0","New Rocker":"YAHO2YI8rWg,0","News Cycle":"YACkoEMGWek,0","Newsreader":"YAHCYkWCns8,0","Nexa":"YAFdJrsoN0U,0","Niramit":"YAFdJhxYZW4,0","Nirmala UI":"YAFcf161eM0,0","Nixie One":"YACgEUtNgZc,0","Norwester":"YACgES4gM44,0","Nosifer":"YAHO2cgIgOc,0","Nothing You Could Do":"YAHO2WqRm_c,0","Noticia Text":"YACkoDm0xlE,0","Noto Color Emoji":"YAGumpcTCok,0","Noto Kufi Arabic":"YACkoGW2dTA,0","Noto Naskh Arabic":"YACkoI8Oj1c,0","Noto Nastaliq Urdu":"YAGU_Q5u0w4,0","Noto Sans":"YACkoCjjZNk,0","Noto Sans Armenian":"YACkoI5u7HA,0","Noto Sans Balinese":"YAHO21bV1BM,0","Noto Sans Batak":"YAHO23YQ0_M,0","Noto Sans Bengali":"YAFdJjnhMdI,0","Noto Sans Buginese":"YAHO2w1hg3c,0","Noto Sans Canadian Aboriginal":"YAHK3L_wQZM,0","Noto Sans Devanagari":"YAFdJnKmmqM,0","Noto Sans Display":"YAHO2eyZBeY,0","Noto Sans Egyptian Hieroglyphs":"YAHO2Tb1y28,0","Noto Sans Ethiopic":"YAHO20DfUMM,0","Noto Sans Georgian":"YACkoFKxqWs,0","Noto Sans Gujarati":"YACkoEDaawU,0","Noto Sans Gurmukhi":"YACkoNT6NTg,0","Noto Sans HK":"YAHO2fCytzw,0","Noto Sans Javanese":"YACkoNo3Bcw,0","Noto Sans JP":"YAFdJiHXlcI,0","Noto Sans Kannada":"YACkoIujelo,0","Noto Sans Khmer":"YACkoFdRIJM,0","Noto Sans KR":"YAGsojZj-RQ,0","Noto Sans Lao":"YAHO2f6jVpw,0","Noto Sans Lao Looped":"YAHO2TSQjpA,0","Noto Sans Malayalam":"YACkoMzSo98,0","Noto Sans Mongolian":"YAHO2xGWFb0,0","Noto Sans Mono":"YAHO2TFVtN0,0","Noto Sans Myanmar":"YACkoPHEdMk,0","Noto Sans Oriya":"YAHO2TmiA1I,0","Noto Sans SC":"YAHO2hDCDFM,0","Noto Sans Sinhala":"YACkoJiU_Ak,0","Noto Sans Sundanese":"YAHO2-nKX_I,0","Noto Sans Syloti Nagri":"YAHO239llPM,0","Noto Sans Symbols":"YAHO2n0Zh0w,0","Noto Sans Symbols 2":"YAHMyYZSWFU,0","Noto Sans Tamil":"YAHO2r9jkew,0","Noto Sans TC":"YAHO2pzGHBE,0","Noto Sans Telugu":"YAHO2uFAQs4,0","Noto Sans Thaana":"YAHO2-c-brc,0","Noto Sans Thai Looped":"YAFdJqlG6-E,0","Noto Sans Tifinagh":"YAHO20RNzLA,0","Noto Serif":"YACkoGNq-XY,0","Noto Serif Bengali":"YAGVuu_j8c8,0","Noto Serif Devanagari":"YAGWNWUpY9s,0","Noto Serif Display":"YAFdJllHsUM,0","Now":"YAFdJrJllfA,0","Numans":"YAHO2nkeXPA,0","Nunito":"YAFdJoNRMmU,1","Nunito Sans":"YAFdtQJYB9w,1","Object Sans":"YAFdJrvXSJc,4","Odibee Sans":"YAD1aGo16Go,0","Ojuju":"YAGiq47biUA,0","Old Standard TT":"YAHO2lhtDcg,0","Oleo Script":"YACgEQQ14jI,0","Onest":"YAHO2kaArOY,0","Oooh Baby":"YAHO2rasdic,0","Open Sans":"YAFdJt8dAY0,1","Open Sans Condensed":"YAD7Rf0lmm4,1","Open Sans Hebrew":"YAFdJlARYMY,0","Open Sauce":"YAFdJs2qTWQ,0","OpenDyslexic":"YAFeoVNs11s,0","Optima":"YAFcf0Fltlg,0","Oranienbaum":"YALBs0MvhmA,0","Orbit":"YAFyMQm0Z54,0","Orbitron":"YAHO2tXXH_o,0","Oswald":"YACgEQY10lw,0","Outfit":"YAHO2nVlg14,0","Over the Rainbow":"YACgEeSbalg,0","Overlock SC":"YAHO2uRyh8A,0","Overpass":"YAFdJhmdIMM,1","Overpass Mono":"YAHO2kkv44I,0","Ovo":"YADK4JHqBpg,0","Oxanium":"YAHO2kINDn0,0","Oxygen":"YAHO2nOU31A,0","Pacifico":"YADLjORQ1u4,0","Padauk":"YACkoMjU4UU,0","Palanquin":"YAFdJkUV3N4,0","Palatino":"YAGLy64uiS8,4","Pangolin":"YADK4DH4-fM,0","Panton":"YAFdJg3DcRA,0","Papyrus":"YAGLy_6cFes,0","Parastoo":"YAHO2jb6OsM,0","Parfumerie Script":"YAGNIDZJMxo,0","Parisienne":"YACgERSYqTw,0","Parkinsans":"YAHO2j-ZSEo,0","Passion One":"YAFdJo9cFec,0","Pathway Extreme":"YAHO2h3f3W0,0","Pathway Gothic One":"YACkoMQo7Mc,0","Patrick Hand":"YAHO2swKcgg,0","Patrick Hand SC":"YAHO2qmdhTY,0","Pattaya":"YADK4HyWEY4,0","Patua One":"YAHO2qRZWLE,0","Paytone One":"YALBs8J6By4,0","Peace Sans":"YACgEUY9wwg,0","Perandory":"YAFJstPFAd8,0","Perandory SemiCondensed":"YAFJsrsM0TY,0","Permanent Marker":"YACgEcB-r-s,0","Petit Formal Script":"YALBsw8cs24,0","Petrona":"YADK4PUbnVg,1","Philosopher":"YAEkTCvkg7Q,0","Phudu":"YAHO2vkIQEo,0","Piazzolla":"YAHMLfLA60A,0","Ping":"YAEYXSRnkF0,0","Pinyon Script":"YACgEQzTJgs,0","Pirata One":"YALBs3j2Xx0,0","Pixelify Sans":"YAHO2v5ARTA,0","Play":"YADK4EFto8o,0","Playball":"YAHO2hWLQJ0,0","Playfair Display":"YAFdJhem5V8,1","Playfair Display SC":"YACgESE7eJQ,0","Playpen Sans":"YAGLNo9uX4s,1","Playpen Sans Arabic":"YAHO2nc_0ZM,0","Playpen Sans Hebrew":"YAHO2j79qsw,0","Playwrite BR":"YAGNffc3m80,0","Playwrite DE Grund":"YAHO2wVaRH0,0","Playwrite ES":"YAHO202sEvg,0","Playwrite FR Moderne":"YAHAihI-vYQ,0","Playwrite FR Trad":"YAHO21NxOkc,0","Playwrite ID":"YAHO27jDFoE,0","Playwrite NZ Basic":"YAHO26KONyE,0","Playwrite PE":"YAHO2xpEIbE,0","Playwrite PL":"YAHO2-LpXjY,0","Playwrite US Modern":"YAGLNnPNQzU,0","Playwrite US Trad":"YAGLNi9xglg,0","Playwrite VN":"YAHO2_bSM7Y,0","ploni":"YAFdta7uu7w,0","Plus Jakarta Sans":"YAHO2gdhi18,0","Poiret One":"YAHO2nweLas,0","Pompiere":"YADK4FSjBn0,0","Pontano Sans":"YAHO2t91rWw,0","Poor Story":"YADK4CSiGn0,0","Poppins":"YAFdJjbTu24,1","Potta One":"YAFShf6np94,0","Pragmatica":"YAEw1pyVaO0,0","Prata":"YACgES4qGnk,0","Press Start 2P":"YAFyGr-8pmQ,0","Pridi":"YAFdJmJ3gqA,0","Prompt":"YAFdJmA6sOY,0","Protest Riot":"YAGXhAFSAis,0","Proxima Nova":"YAFcfjveRFU,0","Proxima Nova Condensed":"YAFcfiSm_SA,0","Proza Libre":"YAHO2nv0NKc,0","PT Mono":"YAHO2lnK_7w,0","PT Sans":"YACgEYbsV-E,0","PT Sans Caption":"YAHO2oZpTQc,0","PT Sans Narrow":"YAHO2glZymI,0","PT Serif":"YACgEcU7Qg4,0","Public Sans":"YAFdJj8NdaU,1","Pyidaungsu":"YACkoGGC7sA,0","Quantico":"YAHO2me4bVc,0","Quattrocento":"YACgEcL5b3s,0","Quattrocento Sans":"YAHO2vuaC0Y,0","Questrial":"YADK4LSvvyE,1","Quick":"YAFdJkrui74,0","Quicksand":"YAFdJpYtCxE,1","Quincy":"YAFdJqpPvDU,0","Racing Sans One":"YACgEbcqMPM,0","Radio Canada":"YAHO2qxyljs,0","Radio Canada Big":"YAHO2r7P8wg,0","Radley":"YADK4O60vp0,0","Rajdhani":"YAFdJoWaWgo,0","Rakkas":"YALBs9kmKNE,0","Raleway":"YAFdJhmxbVQ,1","Ramabhadra":"YACkoN_hhSs,0","Rammetto One":"YAHO2nAqWuQ,0","Rasa":"YAFdJg-9rGY,0","Readex Pro":"YAGVt3RBO3c,0","Recoleta":"YAFcf2ThYuU,2","Recursive":"YAHO2oZn01g,0","Red Hat Display":"YAD1bzs0p0Y,0","Red Hat Mono":"YAHO2gB0kV8,0","Red Hat Text":"YAHO21kkNWg,0","Red Rose":"YAHO2lEPQZY,0","Reddit Mono":"YAHO2oziEFY,0","Reddit Sans":"YAHO2kKAR-8,0","Reem Kufi":"YADSJ0ceOYQ,0","Reenie Beanie":"YAHO2s4qTnk,0","Reggae One":"YAFyL1F3Y-4,0","Rethink Sans":"YAHO2q9_FzY,0","Righteous":"YAHO2oo4-So,0","Road Rage":"YAHO2o82hA4,0","Roboto":"YACgEev4gKc,0","Roboto Condensed":"YACgEan-tYE,0","Roboto Flex":"YAHO2nqK4E8,0","Roboto Mono":"YAFdJkvp3-k,0","Roboto Slab":"YAFdJswIKAg,0","Rochester":"YAHO2kOZ9jU,0","Rock Salt":"YAHO2vFSVxE,0","RocknRoll One":"YAHO2lgev4Y,0","Rockwell":"YAFcfyVZnN0,0","Rockwell Condensed":"YAFcf0bsook,0","Rokkitt":"YAFdJnlBl3o,0","Ropa Sans":"YACkoCA_LhY,0","Rosarivo":"YAHO2iLzbfw,0","Rouge Script":"YAHO2kq-YY8,0","Rowdies":"YAFyL2wl4FI,0","Rozha One":"YACkoMIfZVA,0","Rubik":"YAFdJsMWVVc,0","Rubik Bubbles":"YAFyL5_9NNo,0","Rubik Dirt":"YAFyHRD_ZDY,0","Rubik Distressed":"YAFyHf-r-ow,0","Rubik Glitch":"YAFyL0Ap4GM,0","Rubik Mono One":"YAHO2qtMuC0,0","Rubik Puddles":"YAFyL1AbTTo,0","Rubik Spray Paint":"YAFyG-UMIcc,0","Rubik Wet Paint":"YAHO2mLD_X0,0","Ruda":"YAFdJuuBNyM,1","Rufina":"YADK4FKO8Lg,0","Ruge Boogie":"YAHO2ncwTEE,0","Ruwudu":"YAGVt1otBOY,0","Rye":"YACgEdQP21k,0","Sacramento":"YACgEf5ivwU,0","Saira":"YAFdJk33d3s,0","Saira Condensed":"YAFdJuBuAxg,0","Saira Extra Condensed":"YAFdJiQUvWc,0","Saira ExtraCondensed":"YAFdJiQUvWc,0","Saira Semi Condensed":"YAHO2gfd5g8,0","Saira Stencil One":"YAD1aV1l2HE,0","Sanchez":"YACgEbBJLy8,0","Sancreek":"YALBsyHedNY,0","Sansation":"YAFdJglRFbg,0","Sansita":"YAFdtVdmTsU,0","Sarabun":"YAFdJssSnME,0","Sarala":"YADK4LF5xeY,0","Sarina":"YADK4FQ58sM,0","Satisfy":"YACgEf5XTk0,0","Sawarabi Mincho":"YAD1faq7yjk,0","Scheherazade New":"YAHO2sxcjiY,0","Schibsted Grotesk":"YAHO2sWydRk,0","Schoolbell":"YACgEZHPKsk,0","SEGO":"YAEwfDWdL1Q,0","Segoe Script":"YAF3uTF1s5I,0","Segoe UI":"YAHNdRD1Klw,0","Sen":"YAHO2h5vrRE,0","Shabnam":"YAFdJgALQ8A,0","Shadows Into Light":"YAHO2tztN1k,0","Shadows Into Light Two":"YACgEVD67CI,0","Shantell Sans":"YAFyGytbxDc,0","Share Tech":"YAHO2q4NPs0,0","Share Tech Mono":"YAHO2oHio98,0","Shippori Mincho":"YAGWZNRJkO8,0","Shippori Mincho B1":"YAGWZJnXF8c,0","Short Stack":"YAHO2lg7AII,0","Shrikhand":"YACkoEA0Kc0,0","Sigmar":"YAHO2mmNNPg,0","Sigmar One":"YALBs1_NnIo,0","Signika":"YACgEfiK7GI,0","Signika Negative":"YAHO2rWYEng,0","Silkscreen":"YAHO2rdlQ_o,0","Simonetta":"YADK4LfzWNc,0","Simple Serenity":"YAGLyxclBxw,0","Single Day":"YAGXDZBCspk,0","Sintony":"YAHO2kIBPTg,0","Sirivennela":"YAHO2ougDr8,0","Skillet Condensed":"YAFcf94jzcA,0","Skranji":"YAHO2uPivlQ,0","Slabo 13px":"YAHO2hvaP1I,0","Slabo 27px":"YAHO2n--yeE,0","Slackey":"YAHO2iIaL7o,0","Slackside One":"YAFyMUupIn0,0","Smooch Sans":"YAHO2tPdb20,0","Smythe":"YAHO2rbe4gc,0","Snell Roundhand":"YAFcf-RMpoo,0","Sniglet":"YACgEUJSCy8,0","Sofia":"YAHO2kq3qHg,0","Sofia Sans":"YAHMLUINeco,0","Sofia Sans Condensed":"YAHMLQmSo-Y,0","Sofia Sans Extra Condensed":"YAHMLV0fp0c,0","SolaimanLipi":"YACkoERnapQ,0","Solway":"YAD1fewp_mA,3","Sometype Mono":"YAHO2iXmxiU,0","Song Myung":"YADK4PZtE24,0","Sora":"YAHO2rDTR1E,0","Sorts Mill Goudy":"YADK4Fi0R2c,0","Sour Gummy":"YAHO2r5_oQU,0","Source Code Pro":"YAHO2tzIJbg,0","Source Han Serif JP":"YAFdJgMJ6Bo,0","Source Sans 3":"YAG4lO1Mj10,0","Source Sans Pro":"YACgEQzTv38,0","Source Serif Pro":"YACgEfdj394,0","Space Grotesk":"YAHO2sjPCSM,0","Space Mono":"YADW1-vpsoc,0","Special Elite":"YACgEYVlm9Q,0","Special Gothic":"YAHO2pJyM-A,0","Special Gothic Expanded One":"YAHO2oaS0m0,0","Spectral":"YAHO2rVUHIM,0","Spectral SC":"YAHO2gamQtc,0","Spinnaker":"YAHO2lZ2Jb4,0","Spline Sans":"YAHO2rZC9CE,0","Spline Sans Mono":"YAHO2tw4eZY,0","Squada One":"YADK4PDlAAM,0","Sriracha":"YALBs4sJbXs,0","Staatliches":"YAD1bzJCL-s,0","Stack Sans Headline":"YAHO2n0Qv4w,0","Stack Sans Text":"YAHO2iASH3U,0","Stardos Stencil":"YADK4Mu_Xj0,1","STIX Two Text":"YAHO2joycuk,0","Story Script":"YAHO2jVv8_M,0","Style Script":"YAGLy2PgdK0,0","Sue Ellen Francisco":"YADK4OIbCxo,0","Suez One":"YACkoJMi7_c,0","Sunflower":"YAFdJtJhp3I,1","Suranna":"YADK4MB5J7A,0","SUSE":"YAHO2pLixnA,0","Syncopate":"YAHO2iXpgDY,0","Syne":"YAHML9oLRPc,0","Tahoma":"YAFcfipOFgg,0","Tajawal":"YAFdJg45t1g,0","Tan Angleton":"YAEblOT1UVE,0","TAN Meringue":"YAEwfQVqdIo,0","TAN Nimbus":"YAEwfdrEBqg,0","TAN Twinkle":"YAEwfYBiD_M,0","Tangerine":"YADK4L8oUVI,0","TASA Orbiter":"YAHO2umh_2o,0","tauri":"YAHO2lY-aXg,0","Taviraj":"YAFdJjquxqU,0","Teachers":"YAHVOYTUGQM,0","Teko":"YAFdJsF6lbU,0","Tektur":"YAHMLdkk1tM,0","Telegraf":"YAFdJvl8raw,1","Tenor Sans":"YACgEVY5j_w,0","TeX Gyre Pagella":"YAEfHs2OkUI,0","Texturina":"YAHO2jWkP4o,0","TH Sarabun New":"YACkoFu1RUU,0","Thasadith":"YADvsdHAyH8,0","The Nautigal":"YAGXhB9kr7o,0","The Seasons":"YAFdJnPX3ZE,0","The Youngest":"YAEtfuYOYZQ,1","thongterm":"YAHQupn3T8Q,0","TikTok Sans":"YAHO2of1C4s,0","Tilt Neon":"YAHO2vo8k8w,0","Tilt Warp":"YAHO2uqld84,0","Times":"YAGzXW3gftg,0","Times New Roman":"YAGzXW3gftg,0","Tinos":"YACkoJyNZF4,0","Tiro Bangla":"YAGVuiG7jnE,0","Tiro Devanagari Hindi":"YAGWNCjUq0o,0","Tiro Devanagari Marathi":"YAGWNO-IVTE,0","Tiro Devanagari Sanskrit":"YAGWNHzN1is,0","Tiro Tamil":"YAHO2uoVZ2s,0","Tiro Telugu":"YAHO2nlia1k,0","Titan One":"YAHO2v8eA3A,0","Titillium Web":"YAFdtTOE9xo,0","Tomorrow":"YAFdJlW65k4,0","Traditional Arabic":"YAGLszSchGc,0","Trebuchet MS":"YAFcfrglpVA,0","Trirong":"YAFdJkEiIOI,0","Trocchi":"YACgEV-yq04,0","TT Autonomous Mono":"YAEnSw397H8,0","TT Backwards Script":"YAEnTERS7-o,0","TT Commons Pro":"YAEnTI0o408,0","TT Firs Neue":"YAFdJvPDcxY,0","TT Nooks Script":"YAEnTP1Dpvc,0","TT Norms":"YAFdJoYMYSc,0","Turret Road":"YAHO2pKQLYQ,0","Ubuntu":"YACgERDU--Q,0","Ubuntu Condensed":"YAHO2nCaahY,0","Ubuntu Mono":"YAHO2g6B-Uo,0","Ubuntu Sans":"YAHO2kypvWc,0","Ultra":"YACgEWHSPx0,0","Unbounded":"YAHO2rkdmWY,0","Uncial Antiqua":"YAHO2gmfDAs,0","Uni Neue":"YAFdJswg6_A,0","Unica One":"YALBs74Pdjc,0","UnifrakturCook":"YAHO2srzKxY,0","UnifrakturMaguntia":"YACgEZRHDPA,0","Unkempt":"YAHO2mBTZFk,0","Unna":"YADK4PtOh7E,0","Urbanist":"YAHO2o1IFy0,0","Varela":"YAHO2gPi4IU,0","Varela Round":"YALBs2IK6rw,0","Vazir":"YAFdJkYF8Mg,0","Vazirmatn":"YAHO2z1lH5c,0","Verdana":"YAGzXTctYtQ,0","Verdana Pro":"YAFcf0Q1_fs,0","Vesper Libre":"YAFdJlYPFlI,0","Viaoda Libre":"YAHO2pRunl0,0","Vibes":"YAD1b54KWfE,0","Vidaloka":"YACgEdRnAX0,0","Viga":"YAHO2v8Lzbg,0","Vina Sans":"YAHO2iuWupA,0","Vivaldi":"YAFcf2k4GUc,0","Voga":"YACgEXlE94E,0","Volkhov":"YAHO2uWq-qg,0","Vollkorn":"YAFdJli9wSA,0","VT323":"YACgEYI9BCI,0","Waiting for the Sunrise":"YAHO2nbw3WY,0","Walter Turncoat":"YADK4Mm5Elo,0","WindSong":"YAGXhGUyKSQ,0","Wire One":"YADK4EbTrVk,0","Wix Madefor Display":"YAHO2o-Qfis,0","Wix Madefor Text":"YAHO2rU16Qc,0","Work Sans":"YAGXhLOKv44,0","Xanh Mono":"YAHO2pYt2v0,0","XB Shafigh":"YADK4JLT5uI,0","Yaldevi":"YAHO2l1R4xo,0","Yanone Kaffeesatz":"YAFdtbpuM0E,0","Yantramanav":"YAFdJuZAcfY,0","Yatra One":"YACkoJ228Ho,0","Yellowtail":"YACgEYG4kG4,0","Yeon Sung":"YADK37OOtIA,0","Yeseva One":"YALBs4GWnJw,0","Yesteryear":"YALBs99Qer0,0","Ysabeau":"YAHMLjcdG48,0","Ysabeau Office":"YAHO2uUYDYI,0","Yuji Boku":"YAFGHcN5e_Y,0","Yuji Mai":"YAFGHYm9K5k,0","Yuji Syuku":"YAFFjuwaUks,0","Yusei Magic":"YAEhL8RNAMk,0","zahey":"YADkhmtnUaI,0","Zain":"YAHO2lC1Xkw,0","Zalando Sans":"YAHO2k5OK-M,0","Zalando Sans Expanded":"YAHO2h6OPds,0","Zalando Sans SemiExpanded":"YAHO2nwrt8Y,0","ZCOOL KuaiLe":"YAD1b3Joj4Y,0","ZCOOL QingKe HuangYou":"YAD1b6NgGAg,0","ZCOOL XiaoWei":"YAD1b1xytFY,0","Zen Antique":"YAHMLnS2_WY,0","Zen Antique Soft":"YAHO2k9Rm_4,0","Zen Dots":"YAFyLz3a11E,0","Zen Kaku Gothic Antique":"YAHO2u8F_xk,0","Zen Kaku Gothic New":"YAHO2tS_yps,0","Zen Kurenaido":"YAFKDpCxcZ8,0","Zen Maru Gothic":"YAFdJgMrcdw,0","Zen Old Mincho":"YAHO2tMwaEs,0","Zeyada":"YAHO2lP62P0,0","Zhi Mang Xing":"YAD1b7zC5P4,0","Zilla Slab":"YAFdJpPotmI,0","เอฟซี โฮม":"YAFd-LzBrUk,0","굴림":"YAGNIGB2rgU,0","궁서체":"YAGNIIhCWnU,2","문래러":"YAEm5XP6iWg,0","봉숭아 틴트":"YAEmtw8glko,0","어비 세현체":"YADK4PuF5Do,0","온글잎 콘콘체":"YAHQuDkSMEU,0"},"D":"index.html"}');</script><script src="/_sdk/e0c92b7fd346d1cf.telemetry_sdk.js" integrity="sha512-LolNMnmXmsVw3PMhXj5xMcullMrPBwvpasqMctd0uCIM7QnHshTyY7VFiQg687sp58P2OCZC1haNrmn1sk+nFw=="></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101f46">
+  <title>Seminar Math Masterclass | Advanced Mathematics Learning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=Outfit:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#101f46;--navy2:#172e60;--blue:#3265e7;--sky:#eaf2ff;--yellow:#ffd75c;--ink:#142447;--muted:#5d6980;--white:#fff;--line:#dce6f5}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:#f7faff url('_assets/MAHdIm5dkQs/1') center top / cover no-repeat;color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.6}
+    button,input,select,textarea{font-family:"DM Sans",sans-serif}
+    a{color:inherit}
+    a:focus-visible{outline:3px solid var(--yellow);outline-offset:4px;border-radius:5px}
+    .wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+    .site-header{background:var(--navy);color:white;border-bottom:1px solid rgba(255,255,255,.13)}
+    .nav-row{display:flex;align-items:center;justify-content:space-between;gap:22px;min-height:76px}
+    .brand{font-family:"Outfit",sans-serif;font-weight:900;font-size:19px;letter-spacing:-.035em;text-decoration:none;line-height:1.05}
+    .brand span{display:block;color:var(--yellow);font-size:10px;letter-spacing:.16em;font-weight:800;margin-top:5px}
+    nav{display:flex;gap:27px;flex-wrap:wrap}
+    nav a{text-decoration:none;font-size:13px;font-weight:700;color:#dce8ff;transition:color .2s}
+    nav a:hover{color:var(--yellow)}
+    .hero{position:relative;overflow:hidden;background:radial-gradient(circle at 83% 30%,#3157a9 0,transparent 31%),linear-gradient(135deg,#101f46,#19366f 70%,#1a438a);color:white}
+    .hero:before{content:"";position:absolute;inset:0;opacity:.15;background-image:linear-gradient(#b9d4ff 1px,transparent 1px),linear-gradient(90deg,#b9d4ff 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(90deg,transparent 25%,black)}
+    .hero-inner{position:relative;min-height:590px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:36px;padding:76px 0 88px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;font-weight:800;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+    .eyebrow:before{content:"";width:24px;height:3px;background:var(--yellow);border-radius:3px}
+    h1,h2,h3,p{margin-top:0}
+    h1,h2,h3{font-family:"Outfit",sans-serif}
+    h1{font-size:clamp(46px,6.7vw,86px);line-height:.99;letter-spacing:-.055em;margin:22px 0 19px;font-weight:900;max-width:780px}
+    h1 span{color:var(--yellow)}
+    .hero-sub{font-family:"Outfit",sans-serif;font-size:clamp(18px,2.3vw,28px);font-weight:700;letter-spacing:.015em;margin-bottom:25px}
+    .date-pill{display:inline-block;background:var(--yellow);color:var(--navy);padding:10px 17px;border-radius:100px;font-weight:900;font-size:13px;letter-spacing:.065em;margin-bottom:27px}
+    .hero-tagline{font-size:clamp(20px,2.4vw,29px);line-height:1.3;font-weight:800;max-width:650px;margin-bottom:16px}
+    .hero-question{color:#d4e2ff;max-width:570px;font-size:16px;margin-bottom:8px}
+    .hero-answer{font-size:20px;font-weight:800;color:var(--yellow);margin:0}
+    .math-art{position:relative;height:410px;display:grid;place-items:center}
+    .orbit{position:absolute;width:min(100%,390px);aspect-ratio:1;border:1px dashed rgba(255,255,255,.43);border-radius:50%;transform:rotate(-18deg)}
+    .orbit:after{content:"";position:absolute;inset:40px;border:1px solid rgba(255,255,255,.16);border-radius:50%}
+    .math-card{position:relative;z-index:1;width:258px;height:285px;border-radius:26px;background:#f6f9ff;box-shadow:20px 22px 0 rgba(4,15,43,.22),0 32px 70px rgba(0,0,0,.2);transform:rotate(-9deg);padding:25px;color:var(--navy)}
+    .card-top{display:flex;gap:7px}.card-top i{width:8px;height:8px;background:#9bb9ef;border-radius:50%}
+    .art-equation{font:800 59px/1 "Outfit",sans-serif;letter-spacing:-.07em;margin-top:45px;text-align:center;color:var(--blue)}
+    .art-equation small{font-size:30px;color:var(--navy)}
+    .art-line{height:9px;border-radius:10px;background:#d9e6fa;margin:25px 5px 0}.art-line.short{width:58%;margin-top:10px}
+    .art-badge{position:absolute;background:var(--yellow);color:var(--navy);font:800 22px "Outfit",sans-serif;border-radius:17px;padding:13px 19px;box-shadow:0 15px 25px #07163842}
+    .badge-one{top:25px;right:2%;transform:rotate(12deg)}.badge-two{bottom:22px;left:1%;transform:rotate(-12deg);background:#a9d3ff}
+    .section{padding:95px 0}
+    .section-label{color:var(--blue);font-size:12px;letter-spacing:.18em;font-weight:900;text-transform:uppercase;margin-bottom:12px}
+    h2{font-size:clamp(34px,4vw,54px);letter-spacing:-.045em;line-height:1.1;margin-bottom:23px;font-weight:800}
+    .lead{font-size:18px;color:var(--muted);line-height:1.8}
+    .about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:85px;align-items:start}
+    .about-intro{position:sticky;top:30px}
+    .about-copy p{font-size:17px;line-height:1.85;color:#475672;margin-bottom:22px}
+    .callout{background:var(--sky);border-left:5px solid var(--blue);border-radius:0 14px 14px 0;padding:20px 23px!important;color:var(--navy)!important;font-weight:800}
+    .highlights{background:#ecf3ff}
+    .highlight-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px;align-items:center}
+    .highlight-copy p{color:var(--muted);font-size:17px;line-height:1.8}
+    .mini-facts{display:grid;gap:12px;margin-top:25px}
+    .mini-fact{background:white;border:1px solid #dce7fa;border-radius:14px;padding:14px 18px;font-weight:800;color:var(--navy)}
+    .mini-fact span{color:var(--blue);margin-right:10px}
+    .feature-image{display:block;width:100%;max-width:510px;max-height:680px;object-fit:contain;margin:auto;border-radius:20px;box-shadow:0 20px 55px #24477929}
+    .figure-note{text-align:center;color:#617390;font-size:12px;font-weight:800;letter-spacing:.13em;margin:17px 0 0}
+    .pricing{background:var(--navy);color:white;position:relative;overflow:hidden}
+    .pricing:after{content:"∑  ×  π  +";position:absolute;right:-60px;bottom:-90px;color:#ffffff09;font:900 180px "Outfit",sans-serif;white-space:nowrap;pointer-events:none}
+    .pricing-grid{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+    .pricing .section-label{color:var(--yellow)}
+    .price-card{background:white;color:var(--navy);padding:36px;border-radius:26px;box-shadow:14px 14px 0 #ffffff1a}
+    .price-kicker{font-weight:900;letter-spacing:.16em;font-size:13px}
+    .price-value{font:900 clamp(48px,6vw,76px)/1 "Outfit",sans-serif;letter-spacing:-.05em;color:var(--blue);margin:14px 0 25px}
+    .price-card p{font-weight:800;margin-bottom:12px}
+    .inclusions{list-style:none;padding:0;margin:0;display:grid;gap:9px}
+    .inclusions li{padding:10px 13px;background:#f0f5ff;border-radius:10px;font-weight:700}
+    .affordable{border-top:1px solid #ffffff30;padding-top:25px;margin-top:28px}
+    .affordable h3{color:var(--yellow);font-size:23px;letter-spacing:.03em;margin-bottom:10px}
+    .affordable p{color:#e1ebff;font-size:17px;margin-bottom:12px}
+    .video-stat{display:inline-block;background:#ffffff18;border:1px solid #ffffff30;padding:12px 16px;border-radius:12px;font-weight:800;color:white}
+    .gallery-head{max-width:690px;margin-bottom:34px}
+    .gallery-head p{color:var(--muted)}
+    .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    figure{margin:0}
+    .gallery-card{background:white;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 10px 25px #17376b0a}
+    .gallery-card img{display:block;width:100%;height:245px;object-fit:contain;background:#f0f3f9}
+    .gallery-card figcaption{padding:13px 17px;font-size:12px;font-weight:900;letter-spacing:.11em;color:var(--navy)}
+    .feedback{background:#edf4ff}
+    .feedback-top{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:end;margin-bottom:34px}
+    .feedback-top p{color:#4c5d79;font-size:17px}
+    .feedback-emphasis{background:var(--yellow);border-radius:18px;padding:23px 27px;color:var(--navy);font-family:"Outfit",sans-serif;font-size:22px;font-weight:800;line-height:1.3}
+    .feedback .gallery-card img{height:230px;background:#e6edf8}
+    .closing{background:linear-gradient(135deg,#234ec1,#152c66);color:white;text-align:center;padding:80px 20px}
+    .closing h2{margin-bottom:15px}
+    .closing p{font-size:17px;color:#dbe7ff;max-width:620px;margin:0 auto}
+    footer{background:#0d1936;color:#b8c8e8;padding:26px 0;font-size:13px}
+    .footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .registration{background:#edf4ff;padding:90px 0}
+    .registration-wrap{max-width:790px}
+    .registration-intro{text-align:center;margin-bottom:30px}
+    .registration-intro h2{color:var(--navy);margin-bottom:14px}
+    .registration-intro p{color:#4c5d79;font-size:17px;max-width:640px;margin:0 auto}
+    .registration-card{background:white;border:1px solid var(--line);border-radius:24px;padding:clamp(24px,5vw,48px);box-shadow:0 20px 55px #17376b16}
+    .registration-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+    .field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}
+    .field label{font-weight:800;color:var(--navy);font-size:14px}
+    .required{color:#b62b43}.optional{font-weight:500;color:var(--muted)}
+    .field input,.field select{width:100%;height:48px;border:1px solid #c9d6ec;border-radius:10px;background:#fff;color:var(--ink);padding:0 14px;font-size:15px}
+    .field input:focus-visible,.field select:focus-visible,button:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+    .field-help{font-size:12px;color:var(--muted);line-height:1.5}
+    .submit-button{border:0;background:var(--blue);color:white;padding:15px 30px;border-radius:11px;font-weight:900;letter-spacing:.08em;cursor:pointer;margin-top:28px;min-width:170px}
+    .submit-button:hover{background:#254fc0}.submit-button:disabled{opacity:.65;cursor:wait}
+    .form-status{margin:18px 0 0;color:#a12d3e;font-weight:700}.form-status:empty{display:none}
+    .registration-success{background:#eaf7ee;border:1px solid #b8dfc2;padding:30px;border-radius:16px;text-align:center;color:#164a2d}
+    .registration-success h3{font-size:28px;margin-bottom:9px}.registration-success p{margin:0}
+    .next-button{display:inline-flex;align-items:center;justify-content:center;background:var(--blue);color:#fff;text-decoration:none;border-radius:11px;padding:13px 28px;font-weight:900;letter-spacing:.08em;margin-top:22px;box-shadow:0 9px 22px #3265e733}.next-button:hover{background:#254fc0}
+    .payment{background:linear-gradient(180deg,#edf4ff,#f8fbff);padding:85px 0 100px}.payment-wrap{max-width:1050px}.payment-intro{text-align:center;margin-bottom:35px}.payment-intro h2{color:var(--navy);margin-bottom:10px}.payment-intro>p:last-child{color:var(--muted);font-size:18px}.payment-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}.payment-card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(23px,3.5vw,36px);box-shadow:0 18px 45px #17376b12}.payment-icon{width:52px;height:52px;border-radius:14px;background:#e9f1ff;color:var(--blue);display:grid;place-items:center;margin-bottom:21px}.payment-icon svg{width:27px;height:27px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}.payment-icon.tng{background:#e8f8ff;color:#0074bd;font:900 14px/1.05 "Outfit",sans-serif;text-align:center}.payment-card h3{font-size:24px;color:var(--navy);margin-bottom:20px}.bank-name{color:var(--blue);font:900 30px "Outfit",sans-serif;margin-bottom:14px}.bank-detail{background:#f1f6ff;border-radius:11px;padding:12px 15px;font-weight:800;color:var(--navy);overflow-wrap:anywhere;margin-bottom:10px}.payment-note{color:#50617c;font-size:14px;margin:19px 0 0}.qr-image{display:block;width:min(100%,320px);height:auto;object-fit:contain;margin:0 auto;border:1px solid #e1e8f3;border-radius:12px}.payment-bottom{background:#fff9e9;border:1px solid #f4e3ae;border-radius:16px;padding:19px 22px;margin:27px 0;color:var(--navy);font-weight:800}.payment-actions{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.payment-back{color:var(--blue);font-weight:800;text-decoration:none}.payment-back:hover{text-decoration:underline}.payment-placeholder{color:var(--muted);font-size:14px;margin:0}
+    .receipt-step,.final-success{background:linear-gradient(180deg,#edf4ff,#f8fbff);padding:85px 0 100px}.step-wrap{max-width:790px}.step-intro{text-align:center;margin-bottom:30px}.step-intro h2{color:var(--navy);margin-bottom:10px}.step-intro p{color:var(--muted)}.step-card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(24px,5vw,48px);box-shadow:0 20px 55px #17376b16}.receipt-help{background:#fff9e9;border:1px solid #f4e3ae;border-radius:12px;padding:16px;margin:20px 0;color:var(--navy);font-weight:700}.receipt-help p{margin:0}.receipt-help p+p{margin-top:6px}.receipt-note{color:var(--muted);font-size:14px;margin:16px 0 0}.receipt-ready{color:#166534;font-weight:800;margin:12px 0 0;overflow-wrap:anywhere}.receipt-ready:empty{display:none}.receipt-step input[type=file]{height:auto;min-height:48px;padding:10px 14px;position:relative;z-index:1}.receipt-step .submit-button{position:relative;z-index:1;touch-action:manipulation}.success-heading{color:var(--navy);font-size:clamp(30px,4vw,48px);line-height:1.1}.success-list{list-style:none;padding:0;display:grid;gap:12px}.success-list li{background:#f0f5ff;border-radius:10px;padding:12px 16px}.success-footer{margin-top:28px;font-weight:800;color:var(--navy)}[hidden]{display:none!important}
+    .registration-id-box{background:#edf4ff;border:2px solid var(--blue);border-radius:16px;padding:22px;text-align:center;margin-bottom:24px}.registration-id-label{font-size:13px;font-weight:900;letter-spacing:.16em;color:var(--navy);margin:0 0 8px}.registration-id-value{font:900 clamp(25px,5vw,38px)/1.2 "Outfit",sans-serif;color:var(--blue);letter-spacing:.04em;overflow-wrap:anywhere;margin:0 0 14px}.copy-id{display:inline-flex;align-items:center;justify-content:center;min-height:48px;min-width:170px;background:var(--blue);color:#fff;border:0;border-radius:11px;padding:13px 28px;font-weight:900;letter-spacing:.08em;cursor:pointer;box-shadow:0 8px 20px #3265e733;touch-action:manipulation}.copy-id:hover{background:#254fc0}.registration-id-box #copy-status:not(:empty){color:#166534;font-weight:800;margin:12px 0 0}@media(max-width:580px){.copy-id{width:100%}}.receipt-instructions{padding-left:22px;color:var(--navy);font-weight:700}.receipt-instructions li{margin:9px 0}.receipt-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.receipt-actions .submit-button{margin-top:0}.upload-link{display:inline-flex;align-items:center;justify-content:center;text-align:center;background:var(--blue);color:#fff;padding:15px 22px;border-radius:11px;font-weight:900;text-decoration:none;letter-spacing:.02em}.upload-link:hover{background:#254fc0}.confirmation-panel{background:#fff9e9;border:1px solid #f4e3ae;border-radius:12px;padding:18px;margin-top:18px}.confirmation-panel p{font-weight:800;margin-bottom:12px}.confirmation-actions{display:flex;flex-wrap:wrap;gap:10px}.confirmation-actions button{border:0;border-radius:9px;padding:11px 18px;font-weight:800;cursor:pointer}.confirm-yes{background:var(--blue);color:white}.confirm-no{background:#e7ecf5;color:var(--navy)}
+    @media(max-width:700px){.payment,.receipt-step,.final-success{padding:60px 0}.payment-grid{grid-template-columns:1fr}.payment-actions{align-items:flex-start;flex-direction:column}.receipt-actions,.confirmation-actions{flex-direction:column;align-items:stretch}.receipt-actions>*{width:100%}}
+    @media(max-width:580px){.registration{padding:60px 0}.registration-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.submit-button{width:100%}}
+    @media(max-width:850px){.hero-inner{grid-template-columns:1fr;min-height:auto;padding:70px 0}.math-art{height:330px}.about-grid,.highlight-grid,.pricing-grid,.feedback-top{grid-template-columns:1fr;gap:30px}.about-intro{position:static}.gallery-grid{grid-template-columns:repeat(2,1fr)}.section{padding:72px 0}}
+    @media(max-width:580px){.wrap{width:min(100% - 32px,1160px)}.nav-row{align-items:flex-start;flex-direction:column;padding:18px 0;gap:15px}nav{gap:13px 19px}nav a{font-size:12px}.hero-inner{padding:57px 0 64px;gap:12px}h1{font-size:clamp(43px,12vw,66px)}.hero-sub{font-size:19px}.math-art{height:300px}.math-card{transform:rotate(-7deg) scale(.8)}.orbit{width:280px}.badge-one{right:0}.badge-two{left:0}.section{padding:60px 0}.gallery-grid{grid-template-columns:1fr}.gallery-card img,.feedback .gallery-card img{height:auto;max-height:370px;min-height:170px}.price-card{padding:25px}.feedback-emphasis{font-size:20px}}
+    /* Editorial campaign visual layer */
+    :root{--navy:#091337;--navy2:#182d69;--blue:#6656f5;--sky:#eef1ff;--yellow:#eaff69;--ink:#111b3c;--muted:#55617e;--line:#dce2f4}
+    body{background:#f6f7fc}
+    .wrap{width:min(1200px,calc(100% - 40px))}
+    .site-header{position:relative;z-index:10;background:#091337;border-bottom:1px solid #ffffff24}
+    .nav-row{min-height:82px}
+    .brand{font-size:21px;letter-spacing:-.055em}.brand span{color:var(--yellow)}
+    nav{align-items:center;gap:clamp(12px,1.8vw,25px)}nav a{font-size:12px;white-space:nowrap}nav a:last-child{background:#ffffff16;border:1px solid #ffffff32;padding:10px 16px;border-radius:100px}
+    nav a:last-child:hover{background:#ffffff28}
+    .hero{background:radial-gradient(circle at 78% 40%,#594ce0 0,transparent 35%),radial-gradient(circle at 15% 100%,#254da3 0,transparent 35%),linear-gradient(125deg,#091337 8%,#142761 66%,#251c73);isolation:isolate}
+    .hero:before{opacity:.2;background-size:42px 42px;mask-image:linear-gradient(90deg,transparent 10%,black 70%)}
+    .hero:after{content:"";position:absolute;width:620px;height:620px;right:-260px;top:-250px;border:1px solid #ffffff22;border-radius:50%;box-shadow:0 0 0 75px #ffffff07,0 0 0 155px #ffffff05;pointer-events:none}
+    .hero-inner{min-height:690px;grid-template-columns:1.15fr .85fr;padding:95px 0 105px;gap:20px}
+    .eyebrow{color:var(--yellow);font-size:11px;letter-spacing:.2em}.eyebrow:before{background:var(--yellow)}
+    h1{font-size:clamp(58px,7.8vw,108px);line-height:.89;max-width:790px;margin:25px 0 26px;text-wrap:balance;text-shadow:0 15px 45px #0003}h1 span{color:var(--yellow)}
+    .hero-sub{font-size:clamp(16px,2vw,23px);letter-spacing:.12em;color:#e0e8ff;margin-bottom:18px}
+    .date-pill{background:#ffffff18;color:#fff;border:1px solid #ffffff56;backdrop-filter:blur(12px);font-size:12px;margin-bottom:27px}
+    .hero-tagline{font-size:clamp(21px,2.3vw,28px);max-width:590px;margin-bottom:12px}.hero-question{max-width:540px;color:#c8d4f4}.hero-answer{color:var(--yellow);font-size:17px}
+    .hero-cta{display:inline-flex;align-items:center;gap:35px;margin-top:29px;background:var(--yellow);color:#091337;text-decoration:none;border-radius:100px;padding:17px 20px 17px 26px;font-weight:900;letter-spacing:.08em;box-shadow:0 14px 42px #0005;transition:transform .2s,box-shadow .2s}.hero-cta span{display:grid;place-items:center;background:#091337;color:var(--yellow);width:31px;height:31px;border-radius:50%;font-size:20px}.hero-cta:hover{transform:translateY(-4px);box-shadow:0 20px 48px #0007}
+    .math-art{height:510px;filter:drop-shadow(0 30px 40px #0005)}.orbit{width:min(100%,470px);border:2px dashed #ffffff6b;animation:orbit-spin 45s linear infinite}.orbit:after{inset:54px;border-color:#ffffff43}.math-card{width:300px;height:345px;border-radius:30px;padding:30px;transform:rotate(-10deg);background:linear-gradient(145deg,#fff,#e5eaff);box-shadow:22px 23px 0 #111e51,0 45px 85px #0007}.art-equation{font-size:75px;margin-top:60px;color:var(--blue)}.art-badge{font-size:25px;padding:17px 23px;border:2px solid #091337}.badge-one{top:20px;right:0}.badge-two{bottom:22px;left:0;background:#9fe8ff}
+    .section{padding:110px 0}.section-label{display:inline-flex;align-items:center;gap:10px;color:var(--blue);font-size:11px;letter-spacing:.2em}.section-label:before{content:"";width:26px;height:2px;background:currentColor}
+    h2{font-size:clamp(38px,5vw,64px);line-height:1.02;letter-spacing:-.055em}.lead{font-size:19px}
+    #tentang{background:#fff}.about-grid{gap:90px}.about-intro h2{max-width:490px}.about-copy{background:#f3f5ff;border:1px solid var(--line);border-radius:30px;padding:clamp(24px,4vw,48px);box-shadow:16px 16px 0 #e5eaff}.about-copy p:last-child{margin-bottom:0}.callout{background:#e8eaff;border-left-color:var(--blue);border-radius:12px}
+    .highlights{background:linear-gradient(135deg,#eef1ff,#f9fbff)}.highlight-grid{gap:85px}.mini-facts{grid-template-columns:repeat(3,1fr);gap:10px}.mini-fact{min-height:115px;padding:17px;border-radius:18px;box-shadow:0 10px 25px #14265c0c;transition:transform .2s,box-shadow .2s}.mini-fact span{display:block;margin:0 0 8px}.mini-fact:hover,.gallery-card:hover,.payment-card:hover{transform:translateY(-5px);box-shadow:0 22px 45px #152d681e}.feature-image{background:#fff;border:8px solid #fff;border-radius:28px;box-shadow:18px 20px 0 #d9e0ff,0 30px 55px #122d6930}
+    .pricing{background:radial-gradient(circle at 0 0,#263d92,transparent 45%),#0b1538}.pricing:after{color:#ffffff10}.price-card{border:1px solid #ffffff66;box-shadow:22px 22px 0 #6d69f94d;padding:clamp(28px,4vw,48px)}.price-value{color:var(--blue)}.inclusions{grid-template-columns:repeat(2,1fr)}.inclusions li{background:#f0efff}.video-stat{border-radius:100px}
+    #footage{background:#101b42;color:#fff;overflow:hidden}#footage .section-label{color:var(--yellow)}#footage .gallery-head{max-width:800px}#footage .gallery-head p:last-child{color:#c2cdec}
+    #footage .gallery-grid{grid-template-columns:repeat(6,1fr);gap:18px;align-items:start}#footage .gallery-card{grid-column:span 2;background:#1b2a57;border:1px solid #ffffff2c;border-radius:24px;padding:9px;box-shadow:0 16px 40px #0003;transition:transform .2s,box-shadow .2s}#footage .gallery-card:first-child{grid-column:span 4;grid-row:span 2}#footage .gallery-card:nth-child(4),#footage .gallery-card:nth-child(5){grid-column:span 3}#footage .gallery-card img{height:210px;object-fit:contain;background:#0b1534;border-radius:16px}#footage .gallery-card:first-child img{height:460px}#footage .gallery-card figcaption{color:#dce5ff;padding:13px 12px 8px}
+    .feedback{background:linear-gradient(180deg,#e9edff,#f7f8ff)}.feedback-top{align-items:center}.feedback-emphasis{background:var(--yellow);font-size:clamp(22px,2.5vw,32px);padding:35px;border-radius:26px;box-shadow:15px 15px 0 #d8d5ff;transform:rotate(2deg)}.feedback .gallery-grid{grid-template-columns:repeat(3,1fr);align-items:start}.feedback .gallery-card{padding:8px;border-radius:23px;box-shadow:0 16px 35px #1f2a6815;transition:transform .2s,box-shadow .2s}.feedback .gallery-card:nth-child(3n+2){margin-top:36px}.feedback .gallery-card img{height:290px;object-fit:contain;border-radius:15px}.feedback .gallery-card figcaption{padding:15px}
+    .registration{background:linear-gradient(135deg,#dde5ff,#f6f7ff);padding:105px 0}.registration-wrap{max-width:850px}.registration-intro h2{font-size:clamp(48px,6vw,75px)}.registration-card,.step-card{border-radius:30px;box-shadow:20px 22px 0 #dce2fb,0 35px 70px #1b2b6c16}.field input,.field select{height:54px;border-radius:13px;background:#f9faff}.field input:focus,.field select:focus{border-color:var(--blue)}.submit-button,.next-button,.copy-id,.upload-link{border-radius:100px;transition:transform .2s,background .2s,box-shadow .2s}.submit-button:hover,.next-button:hover,.copy-id:hover,.upload-link:hover{transform:translateY(-2px);background:#4939d1}.registration-success{border-radius:23px}.payment-card{transition:transform .2s,box-shadow .2s}.closing{background:radial-gradient(circle at 90% 0,#594ce0,transparent 40%),#121f53;padding:95px 20px}.closing .section-label{color:var(--yellow)}.closing h2{max-width:730px;margin:0 auto 25px}.closing p:last-child{max-width:700px}.footer-row{align-items:center}
+    @keyframes orbit-spin{to{transform:rotate(342deg)}}
+    @media(max-width:1000px){.nav-row{flex-wrap:wrap;padding:18px 0}nav{gap:12px 20px}.hero-inner{grid-template-columns:1fr  .75fr}.math-art{height:390px}.math-card{transform:rotate(-10deg) scale(.8)}}
+    @media(max-width:850px){.hero-inner{grid-template-columns:1fr;padding:75px 0}.math-art{height:350px}.about-grid,.highlight-grid,.pricing-grid,.feedback-top{grid-template-columns:1fr;gap:35px}.mini-facts{grid-template-columns:repeat(3,1fr)}.feedback .gallery-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:600px){.wrap{width:calc(100% - 36px)}.site-header{position:sticky;top:0}.nav-row{display:block;min-height:0;padding:12px 0}.brand{font-size:17px}.brand span{font-size:8px;margin-top:2px}nav{margin-top:10px;display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:18px;padding:3px 0 7px}nav::-webkit-scrollbar{display:none}nav a{font-size:11px}nav a:last-child{position:sticky;right:0;background:#35478d;box-shadow:-12px 0 15px #091337}.hero-inner{padding:64px 0 60px;gap:5px}.hero h1{font-size:clamp(53px,13vw,77px)}.hero-sub{font-size:15px}.hero-tagline{font-size:22px}.hero-question{font-size:15px}.date-pill{font-size:10px;letter-spacing:.02em}.math-art{height:310px}.math-card{transform:rotate(-10deg) scale(.72)}.orbit{width:290px}.art-badge{font-size:18px;padding:12px 15px}.section{padding:75px 0}.about-copy{box-shadow:9px 9px 0 #e5eaff}.mini-facts{grid-template-columns:1fr}.mini-fact{min-height:0}.mini-fact span{display:inline;margin-right:10px}.inclusions{grid-template-columns:1fr}#footage .gallery-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}#footage .gallery-card,#footage .gallery-card:nth-child(4),#footage .gallery-card:nth-child(5){grid-column:span 1;grid-row:auto}#footage .gallery-card:first-child{grid-column:span 2;grid-row:auto}#footage .gallery-card img{height:170px}#footage .gallery-card:first-child img{height:280px}#footage .gallery-card figcaption{font-size:10px}.feedback .gallery-grid{grid-template-columns:1fr 1fr;gap:12px}.feedback .gallery-card:nth-child(3n+2){margin-top:0}.feedback .gallery-card img{height:190px;min-height:0}.feedback .gallery-card figcaption{font-size:10px}.feedback-emphasis{transform:none;padding:26px}.registration{padding:75px 0}.registration-card,.step-card{box-shadow:9px 10px 0 #dce2fb}.footer-row{display:block}.footer-row span{display:block;margin-bottom:10px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.orbit{animation:none}*,*:before,*:after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
+    /* Advanced Mathematics Learning spotlight */
+    #tentang{overflow:hidden}
+    #tentang .about-grid{align-items:center}
+    #tentang .about-intro h2{max-width:520px}
+    #tentang .about-copy{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(circle at 100% 0%,#e3e0ff 0,transparent 42%),linear-gradient(145deg,#f5f7ff,#edf1ff);padding:clamp(27px,4vw,48px)}
+    #tentang .about-copy:before{content:"";position:absolute;z-index:-1;width:220px;height:220px;right:-85px;top:-105px;border:2px solid #7063ed2b;border-radius:50%;box-shadow:0 0 0 32px #7063ed0d;animation:about-float 11s ease-in-out infinite;pointer-events:none}
+    #tentang .about-copy:after{content:"π  +  x²";position:absolute;right:24px;bottom:5px;color:#6656f510;font:900 clamp(45px,7vw,90px) "Outfit",sans-serif;pointer-events:none;animation:about-float 14s ease-in-out infinite reverse}
+    .about-kicker{color:var(--blue);font:900 11px/1.4 "DM Sans",sans-serif;letter-spacing:.18em;margin:0 0 15px!important}
+    #tentang .about-copy .about-headline{font:900 clamp(29px,3.2vw,44px)/1.08 "Outfit",sans-serif;letter-spacing:-.045em;color:var(--navy);max-width:490px;margin:0 0 18px}
+    #tentang .about-copy .about-subheadline{font-size:16px;line-height:1.65;color:#475672;max-width:520px;margin:0 0 24px}
+    .about-level{display:inline-flex;align-items:center;gap:9px;background:var(--yellow);color:var(--navy);border:2px solid var(--navy);border-radius:100px;padding:9px 17px;font:900 14px/1.2 "Outfit",sans-serif;letter-spacing:.1em;box-shadow:5px 5px 0 #09133725;margin:0 0 24px}
+    .about-benefits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;position:relative;z-index:1}
+    .about-benefit{display:flex;align-items:center;min-height:94px;padding:15px;background:#fff;border:1px solid #dce2f4;border-radius:16px;color:var(--navy);font:800 15px/1.3 "Outfit",sans-serif;box-shadow:0 8px 20px #182d690b;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+    .about-benefit:hover{transform:translateY(-5px);box-shadow:0 16px 28px #182d6926;border-color:#a8a0ff}
+    #tentang .about-reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+    #tentang .about-reveal.is-visible{opacity:1;transform:translateY(0)}
+    #tentang .about-reveal .about-benefit:nth-child(2){transition-delay:.06s}#tentang .about-reveal .about-benefit:nth-child(3){transition-delay:.12s}
+    @keyframes about-float{50%{transform:translate3d(-12px,14px,0) rotate(8deg)}}
+    @media(max-width:600px){#tentang .about-grid{gap:24px}#tentang .about-copy{padding:27px 22px}.about-benefits{grid-template-columns:1fr}.about-benefit{min-height:0;padding:13px 16px}#tentang .about-copy:after{font-size:55px}}
+    @media(prefers-reduced-motion:reduce){#tentang .about-reveal{opacity:1;transform:none}#tentang .about-copy:before,#tentang .about-copy:after{animation:none}}
+    .repeat-section{background:#fff;padding:0 0 105px;overflow:hidden}
+    .repeat-card{position:relative;isolation:isolate;overflow:hidden;min-height:310px;display:flex;align-items:center;padding:clamp(30px,6vw,72px);border-radius:32px;background:radial-gradient(circle at 82% 22%,#6656f5 0,transparent 36%),linear-gradient(125deg,#0b1538,#1d3476 70%,#33258b);color:#fff;box-shadow:20px 22px 0 #e5eaff,0 30px 70px #162b631f;transition:transform .3s ease,box-shadow .3s ease,opacity .7s ease}
+    .repeat-card:hover{transform:translateY(-6px);box-shadow:20px 28px 0 #e5eaff,0 38px 75px #162b6330}
+    .repeat-card:before{content:"";position:absolute;z-index:-1;width:390px;height:390px;right:-85px;top:-135px;border:2px solid #ffffff42;border-radius:50%;box-shadow:0 0 0 55px #ffffff0c,0 0 0 115px #ffffff09;pointer-events:none}
+    .repeat-card:after{content:"x² + π";position:absolute;z-index:-1;right:7%;bottom:-50px;font:900 clamp(95px,16vw,220px)/1 "Outfit",sans-serif;letter-spacing:-.08em;color:#ffffff13;white-space:nowrap;pointer-events:none}
+    .repeat-content{position:relative;z-index:1;max-width:820px}
+    .repeat-label{color:var(--yellow);font-size:11px;font-weight:900;letter-spacing:.2em;text-transform:uppercase;margin:0 0 22px}
+    .repeat-title{font-size:clamp(38px,5.8vw,76px);line-height:.98;letter-spacing:-.055em;max-width:780px;margin:0 0 26px;overflow-wrap:break-word}
+    .repeat-badge{display:inline-flex;align-items:center;border:2px solid var(--navy);border-radius:100px;background:var(--yellow);color:var(--navy);padding:10px 19px;font:900 14px/1.2 "Outfit",sans-serif;letter-spacing:.11em;box-shadow:5px 5px 0 #0004}
+    .repeat-card.repeat-reveal{opacity:0;transform:translateY(24px)}.repeat-card.repeat-reveal.is-visible{opacity:1;transform:translateY(0)}.repeat-card.repeat-reveal.is-visible:hover{transform:translateY(-6px)}
+    @media(max-width:600px){.repeat-section{padding:0 0 75px}.repeat-card{min-height:270px;border-radius:25px;padding:32px 25px;box-shadow:9px 10px 0 #e5eaff}.repeat-card:hover{box-shadow:9px 15px 0 #e5eaff}.repeat-card:before{right:-260px}.repeat-card:after{right:-30px;bottom:-22px}.repeat-title{font-size:clamp(36px,10vw,55px)}}
+    @media(prefers-reduced-motion:reduce){.repeat-card.repeat-reveal{opacity:1;transform:none}}
+    body:not(.program-active) main > section:not(#pilih-program){display:none}
+    body:not(.program-active) nav,body:not(.program-active) .footer-row span:last-child,body.program-repeat .footer-row span:last-child{display:none}
+    body.program-repeat nav a:not(:last-child){display:none}
+    .program-picker{min-height:calc(100vh - 82px);padding:clamp(65px,9vw,120px) 0;background:radial-gradient(circle at 80% 10%,#4937ab 0,transparent 38%),linear-gradient(135deg,#091337,#182d69);color:#fff;display:flex;align-items:center}
+    .picker-heading{text-align:center;max-width:720px;margin:0 auto 45px}.picker-heading h1{font-size:clamp(43px,7vw,82px);margin:12px auto 18px;line-height:1}.picker-heading p{color:#d8e2ff;margin:0;font-size:17px}
+    .program-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.program-option{border:2px solid #ffffff48;border-radius:28px;background:#ffffff12;color:#fff;padding:clamp(24px,4vw,42px);min-height:330px;display:flex;flex-direction:column;align-items:flex-start;text-align:left;cursor:pointer;transition:transform .22s,border-color .22s,background .22s,box-shadow .22s}.program-option:hover,.program-option:focus-visible{transform:translateY(-7px);border-color:var(--yellow);box-shadow:0 26px 55px #0005}.program-option.selected{border-color:var(--yellow);background:#6656f54d;box-shadow:0 0 0 4px #eaff6933,0 20px 50px #0005}.program-option .option-kicker{font-size:13px;font-weight:900;letter-spacing:.18em;color:var(--yellow)}.program-option .option-title{font:900 clamp(31px,4vw,53px)/1.02 "Outfit",sans-serif;letter-spacing:-.045em;margin:24px 0 14px}.program-option .option-badge{border-radius:99px;background:var(--yellow);color:var(--navy);padding:8px 17px;font-size:12px;font-weight:900;letter-spacing:.1em}.option-action{margin-top:auto;padding-top:35px;font-weight:900;letter-spacing:.08em;color:var(--yellow)}.change-program{border:1px solid #c7c2fa;background:#fff;color:var(--blue);padding:10px 18px;border-radius:99px;font-weight:800;cursor:pointer;margin:20px 0 0}.change-program:hover{background:#eef1ff}.program-context{display:inline-block;margin:0 0 16px;padding:7px 14px;border-radius:99px;background:#e8eaff;color:var(--navy);font-weight:900}.program-switchbar{background:#e9edff;text-align:center;padding:10px 16px}.program-switchbar .change-program{margin:0}.program-switchbar strong{margin-right:15px;color:var(--navy)}
+    @media(max-width:700px){.program-picker{min-height:0}.program-options{grid-template-columns:1fr}.program-option{min-height:260px}.picker-heading{margin-bottom:30px}.program-switchbar strong{display:block;margin:0 0 8px}}
+    .repeat-page{background:#f7f8ff}.repeat-hero{background:radial-gradient(circle at 85% 20%,#5748d7,transparent 40%),linear-gradient(130deg,#091337,#172e69);color:white;padding:110px 0 100px;overflow:hidden}.repeat-hero h1{font-size:clamp(48px,8vw,108px);max-width:1000px;line-height:.94}.repeat-hero h1 span{color:var(--yellow)}.repeat-hero .lead{color:#dce4ff;max-width:790px}.repeat-hero .intro-line{font:800 clamp(21px,3vw,34px)/1.2 "Outfit",sans-serif;max-width:800px}.repeat-hero .repeat-badge{margin-top:20px}.repeat-layout{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.repeat-stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:35px}.repeat-stat{background:white;border:1px solid var(--line);border-radius:22px;padding:27px;box-shadow:10px 12px 0 #e5eaff;transition:transform .2s}.repeat-stat:hover,.package-card:hover{transform:translateY(-5px)}.repeat-stat strong{display:block;font:900 clamp(38px,5vw,72px)/1 "Outfit",sans-serif;color:var(--blue)}.repeat-stat b{display:block;color:var(--navy);margin:8px 0}.repeat-stat p{margin:0;color:var(--muted)}.repeat-copy{background:white;border:1px solid var(--line);padding:clamp(25px,4vw,48px);border-radius:26px;box-shadow:15px 16px 0 #e5eaff}.repeat-copy p{color:#475672;font-size:17px}.repeat-list{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.repeat-list li{padding:17px;background:#eef1ff;border-radius:14px;font-weight:700}.repeat-dark{background:#091337;color:white}.repeat-dark .section-label{color:var(--yellow)}.repeat-dark p{color:#dce4ff}.package-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:35px}.package-card{display:block;width:100%;text-align:left;background:white;color:var(--navy);border:3px solid transparent;border-radius:26px;padding:clamp(24px,4vw,40px);cursor:pointer;box-shadow:12px 14px 0 #ffffff20;transition:transform .2s,border-color .2s,box-shadow .2s}.package-card[aria-pressed="true"]{border-color:var(--yellow);box-shadow:0 0 0 5px #eaff6940,12px 14px 0 #ffffff20}.package-card .price{display:block;font:900 68px/1 "Outfit",sans-serif;color:var(--blue);margin:15px 0}.package-card .package-title{display:block;font:900 24px "Outfit",sans-serif}.package-card .package-detail{display:block;margin:13px 0}.package-card ul{padding-left:20px;line-height:2}.package-card .package-check{display:block;margin-top:18px;color:#4b3bd0;font-weight:900}.repeat-cta{margin-top:38px}.repeat-faq{max-width:880px}.repeat-faq details{background:white;border:1px solid var(--line);border-radius:15px;margin:12px 0;padding:18px 22px;box-shadow:5px 6px 0 #e5eaff}.repeat-faq summary{cursor:pointer;font-weight:800;color:var(--navy)}.repeat-faq details p{margin:14px 0 0;color:var(--muted)}.repeat-page .reveal{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s}.repeat-page .reveal.is-visible{opacity:1;transform:none}.repeat-package-note{font-weight:800;color:var(--blue)}
+    @media(max-width:750px){.repeat-layout,.package-grid{grid-template-columns:1fr}.repeat-stat-grid{grid-template-columns:1fr}.repeat-list{grid-template-columns:1fr}.repeat-hero{padding:70px 0}.repeat-hero h1{font-size:clamp(45px,11vw,72px)}}
+    @media(prefers-reduced-motion:reduce){.repeat-page .reveal{opacity:1;transform:none}}
+    /* Repeat SPM package comparison only */
+    #repeat-packages{background:#f7f9f8;color:#182821}
+    #repeat-packages .section-label{color:#28724b}
+    #repeat-packages .package-grid{gap:20px;align-items:stretch;margin-top:34px}
+    #repeat-packages .package-card{display:flex;flex-direction:column;min-width:0;min-height:445px;padding:clamp(24px,3vw,36px);border:2px solid #dce3df;border-radius:22px;background:#fff;color:#182821;box-shadow:0 5px 20px #183d2810;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+    #repeat-packages .package-card[data-package="LIVE CLASS + PLAYBACK"]{border-color:#278251}
+    #repeat-packages .package-card:hover{transform:translateY(-5px);border-color:#278251;box-shadow:0 15px 32px #183d2820}
+    #repeat-packages .package-card:focus-visible{outline:3px solid #146c41;outline-offset:4px}
+    #repeat-packages .package-card[aria-pressed="true"]{border-color:#146c41;background:#f5fbf7;box-shadow:0 0 0 4px #bce8cc,0 15px 32px #183d2820}
+    #repeat-packages .package-title{font:800 clamp(20px,2.3vw,25px)/1.18 "Outfit",sans-serif;letter-spacing:-.025em}
+    #repeat-packages .price{font:800 clamp(48px,5vw,66px)/1 "Outfit",sans-serif;color:#1c3025;margin:18px 0 10px;letter-spacing:-.055em}
+    #repeat-packages .package-card[data-package="LIVE CLASS + PLAYBACK"] .price{color:#167044}
+    #repeat-packages .package-detail{margin:0 0 22px;color:#526158;font-size:16px;line-height:1.5}
+    #repeat-packages .package-card ul{list-style:none;margin:0;padding:20px 0 0;border-top:1px solid #e6ece8;line-height:1.45}
+    #repeat-packages .package-card li{position:relative;padding:0 0 0 25px;margin:0 0 13px;font-size:16px}
+    #repeat-packages .package-card li::before{content:'✓';position:absolute;left:0;top:0;color:#167044;font-weight:800}
+    #repeat-packages .package-check{margin-top:auto;padding-top:16px;color:#176f43;font-size:13px;letter-spacing:.07em}
+    #repeat-packages .recommended-label{display:block;margin:0 0 8px;color:#28724b;font-size:11px;font-weight:800;letter-spacing:.12em}
+    #repeat-packages .recommend-badge{display:table;width:max-content;margin:0 0 16px;padding:6px 12px;border-radius:100px;background:#dff3e7;color:#176c40;font-size:12px;font-weight:800;letter-spacing:.02em}
+    #repeat-packages .repeat-cta{color:#364c3e}
+    @media(max-width:750px){#repeat-packages .package-grid{grid-template-columns:1fr}#repeat-packages .package-card{min-height:0}#repeat-packages .package-check{margin-top:10px}}
+    @media(prefers-reduced-motion:reduce){#repeat-packages .package-card{transition:none}#repeat-packages .package-card:hover{transform:none}}
+    /* Repeat registration only */
+    #repeat-checkout{grid-column:1/-1;display:grid;gap:18px;padding:22px;border:1px solid #b9dccc;border-radius:16px;background:#f5fbf7;color:#183d2a}
+    #repeat-checkout h3{margin:0;font-size:22px;color:#176c40}
+    #repeat-checkout .checkout-package-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    #repeat-checkout .checkout-choice{display:flex;flex-direction:column;gap:9px;padding:20px;border:2px solid #cddbd2;border-radius:16px;background:#fff;cursor:pointer;transition:border-color .2s,box-shadow .2s,background .2s}
+    #repeat-checkout .checkout-choice:has(input:checked){border-color:#146c41;background:#effaf3;box-shadow:0 0 0 3px #bce8cc}
+    #repeat-checkout .checkout-choice:focus-within{outline:3px solid #176c40;outline-offset:3px}
+    #repeat-checkout .checkout-choice-head{display:flex;align-items:center;gap:10px;font-weight:900;color:#183d2a}
+    #repeat-checkout .checkout-choice input{width:21px;height:21px;accent-color:#176c40;flex:none}
+    #repeat-checkout .checkout-choice strong{font:800 34px/1 'Outfit',sans-serif;color:#176c40}
+    #repeat-checkout .checkout-choice small{font-size:14px;color:#526158}
+    #repeat-checkout .package-error{color:#a12d3e;font-weight:800;margin:0}
+    #repeat-checkout .package-error:empty{display:none}
+    @media(max-width:580px){#repeat-checkout .checkout-package-grid{grid-template-columns:1fr}}
+    #repeat-checkout .voucher-row{display:flex;gap:10px;align-items:end;flex-wrap:wrap}
+    #repeat-checkout .voucher-row .field{flex:1 1 200px}
+    #repeat-checkout .voucher-button{min-height:48px;border:0;border-radius:10px;background:#176c40;color:#fff;padding:0 18px;font-weight:800;cursor:pointer}
+    #repeat-checkout .voucher-button:hover{background:#105331}
+    #repeat-checkout .voucher-status{margin:0;font-weight:800}
+    #repeat-checkout .voucher-status[data-valid="true"]{color:#176c40}
+    #repeat-checkout .voucher-status[data-valid="false"]{color:#a12d3e}
+    #repeat-checkout .total-lines{border-top:1px solid #b9dccc;padding-top:15px;margin:0;display:grid;gap:8px}
+    #repeat-checkout .total-lines div{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    #repeat-checkout .total-lines dt{font-weight:700}
+    #repeat-checkout .total-lines dd{margin:0;font-weight:800}
+    #repeat-checkout .total-lines .grand-total{font-size:20px;color:#176c40;border-top:1px solid #b9dccc;padding-top:10px}
+    #repeat-checkout button:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+    @media(max-width:580px){#repeat-checkout{padding:16px}#repeat-checkout .voucher-button{width:100%}}
+    @media(prefers-reduced-motion:reduce){#repeat-checkout *{scroll-behavior:auto}}
+    /* Repeat Edition timetable */
+    .repeat-timetable{background:linear-gradient(145deg,#eef1ff,#f9fbff);padding:42px 0 46px}
+    .repeat-timetable .repeat-timetable-inner{max-width:900px}
+    .repeat-timetable .timetable-intro{margin-bottom:17px}
+    .repeat-timetable h2{color:var(--navy);margin-bottom:0;font-size:clamp(30px,3.7vw,46px)}
+    .repeat-timetable .timetable-card{border-color:#cfe5d8;box-shadow:5px 6px 0 #dceee3}
+    .repeat-timetable .timetable-card:hover{border-color:#8bc9a6;box-shadow:5px 9px 0 #dceee3,0 12px 24px #184c2d1b}
+    .repeat-timetable .timetable-icon{background:#e5f5eb;color:#176c40}
+    .repeat-timetable .timetable-download{background:#176c40}
+    .repeat-timetable .timetable-download:hover{background:#105331}
+    @media(max-width:600px){.repeat-timetable{padding:34px 0 38px}.repeat-timetable .timetable-intro{margin-bottom:15px}.repeat-timetable .timetable-download{width:100%}}
+    /* Advanced Learning timetable */
+    .advanced-timetable{background:linear-gradient(145deg,#eef1ff,#f9fbff);padding:55px 0 48px}
+    .advanced-timetable .timetable-intro{max-width:760px;margin-bottom:22px}
+    .advanced-timetable h2{color:var(--navy);margin-bottom:10px}
+    .advanced-timetable .lead{margin-bottom:0}
+    .timetable-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;max-width:900px}
+    .timetable-card{display:grid;grid-template-columns:50px minmax(0,1fr) auto;grid-template-rows:auto auto;align-items:center;column-gap:18px;min-width:0;background:#fff;border:1px solid var(--line);border-radius:19px;padding:16px 20px;box-shadow:5px 6px 0 #dfe3fa;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+    .timetable-card:hover{transform:translateY(-3px);border-color:#a9a1fc;box-shadow:5px 9px 0 #dfe3fa,0 12px 24px #182d691b}
+    .timetable-icon{grid-row:1/3;width:50px;height:50px;display:grid;place-items:center;border-radius:14px;background:#eeecff;color:var(--blue)}
+    .timetable-icon svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    .timetable-card h3{grid-column:2;font-size:clamp(23px,2.5vw,29px);line-height:1.15;color:var(--navy);margin:0 0 3px}
+    .timetable-card p{grid-column:2;color:var(--muted);font-size:14px;margin:0}
+    .timetable-download{grid-column:3;grid-row:1/3;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:47px;padding:11px 18px;border-radius:100px;background:var(--blue);color:#fff;text-decoration:none;text-align:center;font-size:14px;font-weight:800;transition:background .2s ease,transform .2s ease}
+    .timetable-download:hover{background:#4939d1;transform:translateY(-2px)}
+    .timetable-download:focus-visible{outline:3px solid #091337;outline-offset:4px}
+    .timetable-download svg{width:17px;height:17px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    body.program-active:not(.program-repeat) .advanced-timetable + .registration{padding-top:55px}
+    @media(max-width:600px){.advanced-timetable{padding:45px 0 38px}.timetable-grid{grid-template-columns:1fr;gap:11px}.timetable-card{grid-template-columns:44px minmax(0,1fr);column-gap:13px;row-gap:8px;padding:15px}.timetable-icon{width:44px;height:44px}.timetable-download{grid-column:1/-1;grid-row:3;justify-self:start;min-height:42px;padding:9px 16px}body.program-active:not(.program-repeat) .advanced-timetable + .registration{padding-top:45px}}
+  </style>
+  <script src="/_sdk/86a2694477808850.data_sdk.js" type="text/javascript" integrity="sha512-jqTUOfZarcHGozuXlEKn6FFKWcllUA29mlhMpHgOXiOBDh14I0Izwk2TdrTk8ra+S/5+XeFTdnJk0elL4XrVOg=="></script>
+  <script src="/_sdk/199300a63196ee8e.editing_sdk.js" type="text/javascript" integrity="sha512-2RCpjOyDDe00Ws9FaZqGQz8ud+6nuI5+M8wZV9zsem2VaLQzlWbV1czaE8Hc2yIUfl3LyALTq6p6sCUvMQmmwQ=="></script>
+  <script src="/_sdk/f029cb49dcb201f1.resizing_sdk.js" type="text/javascript" integrity="sha512-tD4B1KpcKEqZPFPQ+lW+LqYPL6GwSdg6BArSb366yCuHcnkChoDswQNORBNYhvZq8BF+0HgF6DAHi6KUvTur4w=="></script>
+ <style>@font-face{font-family:'YAD1aU3sLnI,0';src:url('https://font-public.canva.com/YAD1aU3sLnI/0/DMSans-Regular.f8f3e3f30371f4c7c1589b491.8f7934b3d45567e9cf1f541e008969a9.woff2') format('woff2'),url('https://font-public.canva.com/YAD1aU3sLnI/0/DMSans-Regular.f8f3e3f30371f4c7c1589b491.e6da6f601f225cee36f9b789bd3a2326.woff') format('woff'),url('https://font-public.canva.com/YAD1aU3sLnI/0/DMSans-Regular.f8f3e3f30371f4c7c1589b491.2afba26c51c6bdb410a3ab260c15285f.ttf') format('opentype');font-weight:400;font-style:normal;font-display:swap}@font-face{font-family:'YAD1aU3sLnI,0';src:url('https://font-public.canva.com/YAD1aU3sLnI/0/DMSans-BoldItalic.78a76d2051ca6de7e26877.83b37f2dcbb18c810da7cfa915708210.woff2') format('woff2'),url('https://font-public.canva.com/YAD1aU3sLnI/0/DMSans-BoldItalic.78a76d2051ca6de7e26877.97954b14c8c55ec5ec4228f7cf101262.woff') format('woff'),url('https://font-public.canva.com/YAD1aU3sLnI/0/DMSans-BoldItalic.78a76d2051ca6de7e26877.b04f0cd1d25b0ef9112f1abf043a14e7.ttf') format('opentype');font-weight:700;font-style:italic;font-display:swap}@font-face{font-family:'YAD1aU3sLnI,0';src:url('https://font-public.canva.com/YAD1aU3sLnI/0/DMSans-Italic.1152211e3f5d38da956569f42f.e005df7c7c34fefde116ba9b5a0e51e1.woff2') format('woff2'),url('https://font-public.canva.com/YAD1aU3sLnI/0/DMSans-Italic.1152211e3f5d38da956569f42f.6278712197c4d6b178b9621dc9037370.woff') format('woff'),url('https://font-public.canva.com/YAD1aU3sLnI/0/DMSans-Italic.1152211e3f5d38da956569f42f.e0fbabdc97197c4111f5e2bbf0658cfc.ttf') format('opentype');font-weight:400;font-style:italic;font-display:swap}@font-face{font-family:'YAD1aU3sLnI,0';src:url('https://font-public.canva.com/YAD1aU3sLnI/0/DMSans-Bold.d58362f669e7edb1830e89940d4c.9340013c7d177c83df1edab0cf96ac10.woff2') format('woff2'),url('https://font-public.canva.com/YAD1aU3sLnI/0/DMSans-Bold.d58362f669e7edb1830e89940d4c.e708e75f6212d0e6686e1c64567ff7de.woff') format('woff'),url('https://font-public.canva.com/YAD1aU3sLnI/0/DMSans-Bold.d58362f669e7edb1830e89940d4c.0bcf79ab4ea537bcf8b52dbf09733ea4.ttf') format('opentype');font-weight:700;font-style:normal;font-display:swap}</style></head>
+ <body>
+  <header class="site-header canva-header">
+   <div class="wrap nav-row">
+    <a class="brand canva-link" href="#utama" aria-label="Seminar Math Masterclass, kembali ke atas">MATH MASTERCLASS<span>ADVANCED MATHEMATICS LEARNING</span></a>
+    <nav class="canva-menu" aria-label="Navigasi utama">
+     <a class="canva-link" href="#tentang">Tentang</a> <a class="canva-link" href="#manfaat">Manfaat</a> <a class="canva-link" href="#yuran">Yuran</a> <a class="canva-link" href="#footage">Footage Kelas</a> <a class="canva-link" href="#feedback">Feedback Pelajar</a> <a class="canva-link" href="#pendaftaran" style="color:#dce8ff;text-align:start;direction:ltr;letter-spacing:0.007em;font-size:12px;line-height:1.6;line-height:round(down, 1.6em, 1px);font-family:'YAD1aU3sLnI,0'"><canva-richtext style="display:contents"><span style="font-weight:700;font-kerning:normal">Pendaftaran</span></canva-richtext></a>
+    </nav>
+   </div>
+  </header>
+  <main>
+   <section id="pilih-program" class="program-picker canva-section" aria-labelledby="picker-title">
+    <div class="wrap">
+     <div class="picker-heading">
+      <p class="eyebrow">SEMINAR MATH MASTERCLASS</p>
+      <h1 id="picker-title">PILIH <span>PROGRAM</span> ANDA</h1>
+      <p>Pilih program mengikut tingkatan anda sebelum meneruskan pendaftaran.</p>
+     </div>
+     <div class="program-options" role="group" aria-label="Pilihan program">
+      <button id="choose-repeat" class="program-option canva-button" type="button" data-program="repeat" aria-pressed="false"><span class="option-kicker">MATH MASTERCLASS</span><span class="option-title">REPEAT EDITION</span><span class="option-badge canva-tag">TINGKATAN 5</span><span class="option-action">PILIH PROGRAM INI ↗</span></button> <button id="choose-advanced" class="program-option canva-button" type="button" data-program="advanced" aria-pressed="false"><span class="option-kicker">MATH MASTERCLASS</span><span class="option-title">ADVANCED LEARNING</span><span class="option-badge canva-tag">TINGKATAN 1–4</span><span class="option-action">PILIH PROGRAM INI ↗</span></button>
+     </div>
+    </div>
+   </section>
+   <div id="program-switchbar" class="program-switchbar canva-banner" hidden>
+    <strong id="program-switch-label"></strong><button id="change-program" class="change-program canva-button" type="button">Tukar program</button>
+   </div>
+   <section id="utama" class="hero canva-banner" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+     <div>
+      <div class="eyebrow">Advanced Mathematics Learning</div>
+      <h1 id="hero-title">SEMINAR <span>MATH</span> MASTERCLASS</h1>
+      <p class="hero-sub">SEMINAR MATEMATIK CUTI SEKOLAH</p>
+      <div class="date-pill canva-tag">20 DISEMBER 2026 - 2 JANUARI 2027</div>
+      <p class="hero-tagline">Belajar Awal. Faham Lebih Mendalam. Bersedia Lebih Awal !</p>
+      <p class="hero-question">Pernah terfikir bagaimana rasanya mempelajari silibus Matematik tahun hadapan sebelum sesi persekolahan bermula?</p>
+      <p class="hero-answer">Inilah peluang anda!</p>
+      <a id="hero-register" class="hero-cta canva-button" href="#pendaftaran">DAFTAR SEKARANG <span aria-hidden="true">↗</span></a>
+     </div>
+     <div class="math-art" aria-hidden="true">
+      <div class="orbit"></div>
+      <div class="math-card">
+       <div class="card-top">
+        <i></i><i></i><i></i>
+       </div>
+       <div class="art-equation">
+        x² <small>+</small> 1
+       </div>
+       <div class="art-line"></div>
+       <div class="art-line short"></div>
+      </div>
+      <div class="art-badge badge-one">π ≈ 3.14</div>
+      <div class="art-badge badge-two">a² + b²</div>
+     </div>
+    </div>
+   </section>
+   <section id="tentang" class="section canva-section" aria-labelledby="about-title">
+    <div class="wrap about-grid">
+     <div class="about-intro about-reveal">
+      <p class="section-label">Kenali program</p>
+      <h2 id="about-title">Langkah awal untuk lebih yakin dalam Matematik.</h2>
+     </div>
+     <div class="about-copy about-reveal canva-card">
+      <p class="about-kicker canva-text">ADVANCED MATHEMATICS LEARNING</p>
+      <h3 class="about-headline">Naik level Matematik masa cuti sekolah!</h3>
+      <p class="about-subheadline canva-text">Program khas untuk pelajar yang nak faham konsep dengan lebih jelas, belajar topik baharu dengan lebih yakin dan bina asas yang kukuh sebelum sesi persekolahan seterusnya.</p>
+      <span class="about-level canva-tag">TINGKATAN 1–4</span>
+      <div class="about-benefits" aria-label="Manfaat pembelajaran">
+       <div class="about-benefit canva-card">Belajar lebih tersusun.</div>
+       <div class="about-benefit canva-card">Faham lebih mendalam.</div>
+       <div class="about-benefit canva-card">Bersedia lebih awal.</div>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section id="repeat-edition" class="repeat-page canva-section" aria-labelledby="repeat-title">
+    <div class="repeat-hero">
+     <div class="wrap reveal">
+      <p class="eyebrow">INTRODUCING</p>
+      <h1 id="repeat-title">MATH MASTERCLASS: <span>REPEAT SPM EDITION</span></h1>
+      <p class="intro-line">It’s time to restart. It’s time to rebuild. It’s time to master Mathematics.</p>
+      <span class="repeat-badge canva-tag">TINGKATAN 5</span>
+      <p class="lead" style="margin-top:30px">Peperiksaan ulangan bukan pengakhiran perjalanan. Inilah peluang untuk memperkukuh penguasaan Matematik melalui pendekatan pembelajaran yang lebih strategik dan sistematik.</p>
+      <p class="lead">MATH MASTERCLASS hadir sebagai program intensif khas untuk calon SPM yang ingin mempersiapkan diri dengan lebih baik.</p>
+      <a class="hero-cta canva-button" href="#repeat-packages">LIHAT PAKEJ <span aria-hidden="true">↗</span></a>
+     </div>
+    </div>
+    <div class="section">
+     <div class="wrap repeat-layout">
+      <div class="reveal">
+       <p class="section-label">KENALI PROGRAM</p>
+       <h2>APA ITU MATH MASTERCLASS?</h2>
+       <p class="lead">Matlamat utama: Membina kefahaman, memperkukuh strategi dan meningkatkan keyakinan dalam Matematik.</p>
+      </div>
+      <div class="repeat-copy canva-card reveal">
+       <p>MATH MASTERCLASS merupakan program pembelajaran intensif Matematik yang direka khas untuk membantu calon SPM Tingkatan 5 membuat persediaan menghadapi peperiksaan ulangan.</p>
+       <p>Program ini menggabungkan penggunaan tiga set kertas percubaan (Trial SPM) dengan kaedah pembelajaran yang menekankan analisis soalan, strategi penyelesaian dan penguasaan konsep Matematik.</p>
+       <p>Melalui empat sesi pembelajaran secara dalam talian, peserta akan dibimbing untuk memahami pendekatan menjawab soalan dengan lebih teratur.</p>
+      </div>
+     </div>
+    </div>
+    <div class="section" style="background:#eef1ff">
+     <div class="wrap reveal">
+      <p class="section-label">PROGRAM HIGHLIGHTS</p>
+      <h2>Belajar dengan lebih terarah.</h2>
+      <div class="repeat-stat-grid">
+       <div class="repeat-stat canva-card">
+        <strong>04</strong><b>LIVE SESSIONS</b>
+        <p>Empat sesi pembelajaran intensif.</p>
+       </div>
+       <div class="repeat-stat canva-card">
+        <strong>03</strong><b>TRIAL SETS</b>
+        <p>Tiga set latihan percubaan SPM.</p>
+       </div>
+       <div class="repeat-stat canva-card">
+        <strong>60 MIN</strong><b>PER SESSION</b>
+        <p>Satu jam bagi setiap sesi.</p>
+       </div>
+      </div>
+     </div>
+    </div>
+    <div class="section">
+     <div class="wrap repeat-layout">
+      <div class="reveal">
+       <p class="section-label">WHAT YOU WILL GET</p>
+       <h2>Apa yang bakal diperoleh?</h2>
+      </div>
+      <ul class="repeat-list canva-list reveal">
+       <li>PDF 3 set Trial SPM Matematik.</li>
+       <li>Skema jawapan lengkap.</li>
+       <li>Empat sesi pembelajaran.</li>
+       <li>Kaedah dan strategi menjawab soalan.</li>
+       <li>Analisis soalan dan perbincangan.</li>
+       <li>Rakaman playback mengikut pakej yang dipilih.</li>
+      </ul>
+     </div>
+    </div>
+    <div id="repeat-media" class="section" aria-labelledby="repeat-media-title" style="background:#eef1ff">
+     <div class="wrap reveal">
+      <p class="section-label">SUASANA KELAS &amp; SUARA PELAJAR</p>
+      <h2 id="repeat-media-title">Lihat pengalaman pembelajaran sebenar.</h2>
+      <p class="lead">Visual kelas dan maklum balas pelajar yang turut dikongsikan dalam Advanced Learning.</p>
+      <div class="gallery-grid">
+       <figure class="gallery-card canva-card">
+        <img id="repeat-footage-kelas-1" class="canva-image" src="_assets/MAHdIf9ODWo/1" alt="Kolaj paparan pengajar menerangkan Matematik di hadapan skrin" loading="lazy">
+        <figcaption>FOOTAGE KELAS · 01</figcaption>
+       </figure>
+       <figure class="gallery-card canva-card">
+        <img id="repeat-footage-kelas-2" class="canva-image" src="_assets/MAHdITPyIOk/1" alt="Paparan senarai video kelas Matematik secara langsung" loading="lazy">
+        <figcaption>FOOTAGE KELAS · 02</figcaption>
+       </figure>
+       <figure class="gallery-card canva-card">
+        <img id="repeat-footage-kelas-3" class="canva-image" src="_assets/MAHdIUWXPQI/1" alt="Kolaj kelas tuisyen fizikal Matematik dan seminar pelajar" loading="lazy">
+        <figcaption>FOOTAGE KELAS · 03</figcaption>
+       </figure>
+      </div>
+      <h3 id="repeat-feedback-title" class="section-label" style="margin-top:42px">MAKLUM BALAS PELAJAR</h3>
+      <div class="gallery-grid" aria-labelledby="repeat-feedback-title">
+       <figure class="gallery-card canva-card">
+        <img id="repeat-feedback-pelajar-1" class="canva-image" src="_assets/MAHdISOaZLg/1" alt="Tangkapan skrin maklum balas pelajar tentang penerangan dan rakaman kelas" loading="lazy">
+        <figcaption>FEEDBACK PELAJAR · 01</figcaption>
+       </figure>
+       <figure class="gallery-card canva-card">
+        <img id="repeat-feedback-pelajar-2" class="canva-image" src="_assets/MAHdIfyzFnA/1" alt="Tangkapan skrin komen pelajar yang seronok belajar Matematik" loading="lazy">
+        <figcaption>FEEDBACK PELAJAR · 02</figcaption>
+       </figure>
+       <figure class="gallery-card canva-card">
+        <img id="repeat-feedback-pelajar-3" class="canva-image" src="_assets/MAHdIZI_Xbw/1" alt="Tangkapan skrin mesej pelajar tentang peningkatan markah Matematik" loading="lazy">
+        <figcaption>FEEDBACK PELAJAR · 03</figcaption>
+       </figure>
+      </div>
+     </div>
+    </div>
+    <div id="repeat-packages" class="section repeat-dark">
+     <div class="wrap reveal">
+      <p class="section-label">REGISTRATION PACKAGES</p>
+      <h2>Choose Your Learning Package</h2>
+      <div class="package-grid" role="group" aria-label="Pilihan pakej">
+       <button type="button" class="package-card canva-card" data-package="PLAYBACK ONLY" aria-pressed="false"><span class="package-title">PLAYBACK ONLY</span><span class="price">RM12</span><span class="package-detail">Belajar mengikut masa sendiri.</span> 
+        <ul>
+         <li>4 sesi rakaman kelas</li>
+         <li>PDF 3 set Trial SPM</li>
+         <li>Skema jawapan</li>
+         <li>Akses playback</li>
+        </ul> 
+        <span class="package-check">PILIH PAKEJ INI ↗</span></button><button type="button" class="package-card canva-card" data-package="LIVE CLASS + PLAYBACK" aria-pressed="false"><span class="recommended-label">RECOMMENDED PACKAGE</span><span class="recommend-badge canva-tag">Pilihan utama</span><span class="package-title">LIVE CLASS + PLAYBACK</span><span class="price">RM15</span><span class="package-detail">Pembelajaran secara langsung dan fleksibel.</span> 
+        <ul>
+         <li>4 sesi kelas LIVE melalui Zoom</li>
+         <li>Rakaman playback</li>
+         <li>PDF 3 set Trial SPM</li>
+         <li>Skema jawapan</li>
+         <li>Interaksi bersama pengajar</li>
+        </ul> 
+        <span class="package-check">PILIH PAKEJ INI ↗</span></button>
+      </div>
+      <div class="repeat-cta">
+       <p id="package-status" role="status">Pilih pakej untuk meneruskan pendaftaran.</p>
+       <a id="repeat-register" class="hero-cta canva-button" href="#pendaftaran" hidden>DAFTAR SEKARANG <span aria-hidden="true">↗</span></a>
+      </div>
+     </div>
+    </div>
+    <div class="section">
+     <div class="wrap repeat-faq reveal">
+      <p class="section-label">FREQUENTLY ASKED QUESTIONS</p>
+      <h2>Soalan lazim</h2>
+      <details class="canva-panel">
+       <summary>Siapakah yang boleh menyertai program ini?</summary>
+       <p>Program ini terbuka kepada calon SPM Tingkatan 5 yang ingin membuat persediaan Matematik.</p>
+      </details>
+      <details class="canva-panel">
+       <summary>Berapa lama tempoh program?</summary>
+       <p>Program ini mempunyai empat sesi pembelajaran. Setiap sesi berlangsung selama satu jam.</p>
+      </details>
+      <details class="canva-panel">
+       <summary>Di manakah kelas LIVE dijalankan?</summary>
+       <p>Kelas dijalankan secara dalam talian menggunakan Zoom.</p>
+      </details>
+      <details class="canva-panel">
+       <summary>Adakah saya akan mendapat rakaman kelas?</summary>
+       <p>Ya. Peserta pakej Live + Playback dan Playback Only akan mendapat akses rakaman kelas.</p>
+      </details>
+      <details class="canva-panel">
+       <summary>Adakah bahan pembelajaran disediakan?</summary>
+       <p>Ya. Peserta akan menerima PDF tiga set Trial SPM berserta skema jawapan.</p>
+      </details>
+      <details class="canva-panel">
+       <summary>Berapakah yuran penyertaan?</summary>
+       <p>RM12 untuk Playback Only dan RM15 untuk Live Class + Playback.</p>
+      </details>
+      <details class="canva-panel">
+       <summary>Bilakah program akan bermula?</summary>
+       <p>Tarikh rasmi akan diumumkan kemudian kepada peserta berdaftar.</p>
+      </details>
+     </div>
+    </div>
+    <section id="repeat-timetable" class="repeat-timetable canva-section" aria-labelledby="repeat-timetable-title">
+     <div class="wrap repeat-timetable-inner">
+      <div class="timetable-intro">
+       <p class="section-label">Jadual kelas · Repeat Edition</p>
+       <h2 id="repeat-timetable-title">REPEAT EDITION TIME TABLE</h2>
+      </div>
+      <article class="timetable-card canva-card" aria-labelledby="repeat-timetable-card-title">
+       <div class="timetable-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+         <rect x="3" y="5" width="18" height="16" rx="2" /><path d="M7 3v4M17 3v4M3 10h18M8 14h3M8 17h3" />
+        </svg>
+       </div>
+       <h3 id="repeat-timetable-card-title">Repeat SPM Edition</h3>
+       <p>Jadual kelas Repeat Edition</p>
+       <a id="download-repeat-timetable" class="timetable-download canva-button" href="https://drive.google.com/file/d/1fsBUqjluH_IPo0YO8fh2Oh73WWUlyDYX/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" aria-label="Download Jadual Repeat SPM Edition, buka Google Drive dalam tab baharu">Download Jadual 
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+         <path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v3h16v-3" />
+        </svg> </a>
+      </article>
+     </div>
+    </section>
+   </section>
+   <section id="manfaat" class="section highlights canva-section" aria-labelledby="benefits-title">
+    <div class="wrap highlight-grid">
+     <div class="highlight-copy">
+      <p class="section-label">Apa yang anda akan dapat?</p>
+      <h2 id="benefits-title">Lebih daripada sekadar kelas.</h2>
+      <p>Terokai manfaat seminar melalui visual ringkas ini — daripada pembelajaran awal hingga akses rakaman untuk ulang kaji.</p>
+      <div class="mini-facts">
+       <div class="mini-fact canva-card">
+        <span>01 /</span> Persediaan awal
+       </div>
+       <div class="mini-fact canva-card">
+        <span>02 /</span> Rakaman kelas
+       </div>
+       <div class="mini-fact canva-card">
+        <span>03 /</span> Ulang kaji fleksibel
+       </div>
+      </div>
+     </div>
+     <figure>
+      <img id="gambar-1-manfaat" class="feature-image canva-image" src="_assets/MAHdIqUDnj0/1" alt="GAMBAR 1: infografik manfaat seminar termasuk kelas, rakaman dan akses playback" loading="lazy">
+      <figcaption class="figure-note"></figcaption>
+     </figure>
+    </div>
+   </section>
+   <section id="yuran" class="section pricing canva-section" aria-labelledby="pricing-title">
+    <div class="wrap pricing-grid">
+     <div>
+      <p class="section-label">Nilai hebat untuk pembelajaran</p>
+      <h2 id="pricing-title">Belajar lebih awal, dengan yuran yang berpatutan.</h2>
+      <div class="affordable">
+       <h3>AFFORDABLE LEARNING</h3>
+       <p>RM25 untuk 4 kelas. Hanya RM6.25 bagi seiap kelas dan termasuk rakaman kelas semua level.</p>
+       <div class="video-stat canva-tag">You can access 16 Video = 16 Hour Unlimited !</div>
+      </div>
+     </div>
+     <div class="price-card canva-card">
+      <div class="price-kicker">YURAN PENYERTAAN</div>
+      <div class="price-value">HANYA RM25 SAHAJA</div>
+      <p>Yuran ini merangkumi :</p>
+      <ul class="inclusions canva-list">
+       <li>✅4 kali kelas / 1 jam</li>
+       <li>✅Live Class</li>
+       <li>✅All Level Playback [F2-F5]</li>
+       <li>✅Material Latihan</li>
+      </ul>
+     </div>
+    </div>
+   </section>
+   <section id="footage" class="section canva-section" aria-labelledby="footage-title">
+    <div class="wrap">
+     <div class="gallery-head">
+      <p class="section-label">Suasana pembelajaran</p>
+      <h2 id="footage-title">FOOTAGE KELAS</h2>
+      <p class="lead">Lihat sendiri suasana kelas dan rakaman pembelajaran yang dikongsikan.</p>
+     </div>
+     <div class="gallery-grid">
+      <figure class="gallery-card canva-card">
+       <img id="footage-kelas-1" class="canva-image" src="_assets/MAHdIf9ODWo/1" alt="Kolaj paparan pengajar menerangkan Matematik di hadapan skrin" loading="lazy">
+       <figcaption>FOOTAGE KELAS · 01</figcaption>
+      </figure>
+      <figure class="gallery-card canva-card">
+       <img id="footage-kelas-2" class="canva-image" src="_assets/MAHdITPyIOk/1" alt="Paparan senarai video kelas Matematik secara langsung" loading="lazy">
+       <figcaption>FOOTAGE KELAS · 02</figcaption>
+      </figure>
+      <figure class="gallery-card canva-card">
+       <img id="footage-kelas-3" class="canva-image" src="_assets/MAHdIUWXPQI/1" alt="Kolaj kelas tuisyen fizikal Matematik dan seminar pelajar" loading="lazy">
+       <figcaption>FOOTAGE KELAS · 03</figcaption>
+      </figure>
+      <figure class="gallery-card canva-card">
+       <img id="footage-kelas-4" class="canva-image" src="_assets/MAHdIeFWGiQ/1" alt="Paparan pelbagai rakaman kelas Matematik bersama pengajar" loading="lazy">
+       <figcaption>FOOTAGE KELAS · 04</figcaption>
+      </figure>
+      <figure class="gallery-card canva-card">
+       <img id="footage-kelas-5" class="canva-image" src="_assets/MAHdIYbUOdM/1" alt="Paparan pilihan video Matematik, seminar dan playback kelas" loading="lazy">
+       <figcaption>FOOTAGE KELAS · 05</figcaption>
+      </figure>
+     </div>
+    </div>
+   </section>
+   <section id="feedback" class="section feedback canva-section" aria-labelledby="feedback-title">
+    <div class="wrap">
+     <div class="feedback-top">
+      <div>
+       <p class="section-label">Suara pelajar</p>
+       <h2 id="feedback-title">WHAT STUDENT SAY ???</h2>
+       <p>Pengalaman dan maklum balas daripada pelajar yang pernah mengikuti kelas sebelum ini.</p>
+       <p><strong>Your progress is our motivation. Your success is our goal.</strong></p>
+      </div>
+      <div class="feedback-emphasis canva-banner">
+       Tengok sendiri bagaimana pendekatan tutor kepada pelajar.
+       <br>
+       Terlalu banyak feedback yang positif !
+      </div>
+     </div>
+     <h3 id="testimonial-gallery-title" class="section-label">FEEDBACK PELAJAR</h3>
+     <div class="gallery-grid" aria-labelledby="testimonial-gallery-title">
+      <figure class="gallery-card canva-card">
+       <img id="feedback-pelajar-1" class="canva-image" src="_assets/MAHdISOaZLg/1" alt="Tangkapan skrin maklum balas pelajar tentang penerangan dan rakaman kelas" loading="lazy">
+       <figcaption>FEEDBACK PELAJAR · 01</figcaption>
+      </figure>
+      <figure class="gallery-card canva-card">
+       <img id="feedback-pelajar-2" class="canva-image" src="_assets/MAHdIfyzFnA/1" alt="Tangkapan skrin komen pelajar yang seronok belajar Matematik" loading="lazy">
+       <figcaption>FEEDBACK PELAJAR · 02</figcaption>
+      </figure>
+      <figure class="gallery-card canva-card">
+       <img id="feedback-pelajar-3" class="canva-image" src="_assets/MAHdIZI_Xbw/1" alt="Tangkapan skrin mesej pelajar tentang peningkatan markah Matematik" loading="lazy">
+       <figcaption>FEEDBACK PELAJAR · 03</figcaption>
+      </figure>
+      <figure class="gallery-card canva-card">
+       <img id="feedback-pelajar-4" class="canva-image" src="_assets/MAHdIVALuLA/1" alt="Maklum balas pelajar tentang cara pengajaran yang mudah difahami" loading="lazy">
+       <figcaption>FEEDBACK PELAJAR · 04</figcaption>
+      </figure>
+      <figure class="gallery-card canva-card">
+       <img id="feedback-pelajar-5" class="canva-image" src="_assets/MAHdIZnbodc/1" alt="Maklum balas pelajar yang menghargai pengajaran sabar dan terperinci" loading="lazy">
+       <figcaption>FEEDBACK PELAJAR · 05</figcaption>
+      </figure>
+      <figure class="gallery-card canva-card">
+       <img id="feedback-pelajar-6" class="canva-image" src="_assets/MAHdIUKc3w0/1" alt="Maklum balas pelajar bersama gambar keputusan Matematik" loading="lazy">
+       <figcaption>FEEDBACK PELAJAR · 06</figcaption>
+      </figure>
+     </div>
+    </div>
+   </section>
+   <section id="advanced-timetable" class="advanced-timetable canva-section" aria-labelledby="advanced-timetable-title" hidden>
+    <div class="wrap">
+     <div class="timetable-intro">
+      <p class="section-label">Jadual kelas · Advanced Learning</p>
+      <h2 id="advanced-timetable-title">ADVANCED LEARNING TIME TABLE</h2>
+      <p class="lead">Pilih tingkatan anda dan buka jadual kelas melalui pautan di bawah.</p>
+     </div>
+     <div class="timetable-grid">
+      <article class="timetable-card canva-card" aria-labelledby="timetable-form-2">
+       <div class="timetable-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+         <rect x="3" y="5" width="18" height="16" rx="2" /><path d="M7 3v4M17 3v4M3 10h18M8 14h3M8 17h3" />
+        </svg>
+       </div>
+       <h3 id="timetable-form-2">Form 2</h3>
+       <p>Jadual kelas Advanced Learning</p>
+       <a id="download-form-2" class="timetable-download canva-button" href="https://drive.google.com/file/d/1ZevLbBCNTMw8dkm9GtPsjDuwPMWjQb5t/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" aria-label="Download Jadual Form 2, buka Google Drive dalam tab baharu">Download Jadual 
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+         <path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v3h16v-3" />
+        </svg></a>
+      </article>
+      <article class="timetable-card canva-card" aria-labelledby="timetable-form-3">
+       <div class="timetable-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+         <rect x="3" y="5" width="18" height="16" rx="2" /><path d="M7 3v4M17 3v4M3 10h18M8 14h3M8 17h3" />
+        </svg>
+       </div>
+       <h3 id="timetable-form-3">Form 3</h3>
+       <p>Jadual kelas Advanced Learning</p>
+       <a id="download-form-3" class="timetable-download canva-button" href="https://drive.google.com/file/d/15sa_DxqAndvuKSVRLeZa-0RdayUx0Uf5/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" aria-label="Download Jadual Form 3, buka Google Drive dalam tab baharu">Download Jadual 
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+         <path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v3h16v-3" />
+        </svg></a>
+      </article>
+      <article class="timetable-card canva-card" aria-labelledby="timetable-form-4">
+       <div class="timetable-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+         <rect x="3" y="5" width="18" height="16" rx="2" /><path d="M7 3v4M17 3v4M3 10h18M8 14h3M8 17h3" />
+        </svg>
+       </div>
+       <h3 id="timetable-form-4">Form 4</h3>
+       <p>Jadual kelas Advanced Learning</p>
+       <a id="download-form-4" class="timetable-download canva-button" href="https://drive.google.com/file/d/1GA-GkFWw5H-Z_gASsDW5cQHO-Smsf7j6/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" aria-label="Download Jadual Form 4, buka Google Drive dalam tab baharu">Download Jadual 
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+         <path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v3h16v-3" />
+        </svg></a>
+      </article>
+      <article class="timetable-card canva-card" aria-labelledby="timetable-form-5">
+       <div class="timetable-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+         <rect x="3" y="5" width="18" height="16" rx="2" /><path d="M7 3v4M17 3v4M3 10h18M8 14h3M8 17h3" />
+        </svg>
+       </div>
+       <h3 id="timetable-form-5">Form 5</h3>
+       <p>Jadual kelas Advanced Learning</p>
+       <a id="download-form-5" class="timetable-download canva-button" href="https://drive.google.com/file/d/1JsHKWaipLk1DCfTavHFsldLLvor5oBpo/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" aria-label="Download Jadual Form 5, buka Google Drive dalam tab baharu">Download Jadual 
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+         <path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v3h16v-3" />
+        </svg></a>
+      </article>
+     </div>
+    </div>
+   </section>
+   <section id="pendaftaran" class="registration canva-section" aria-labelledby="registration-title">
+    <div class="wrap registration-wrap">
+     <div class="registration-intro">
+      <h2 id="registration-title">PENDAFTARAN</h2>
+      <p id="registration-program" class="program-context canva-tag"></p>
+      <p id="registration-package" class="repeat-package-note" hidden></p>
+      <p>Sila isi dengan betul dan tepat. Sebarang pembetulan tidak dibenarkan selepas SUBMIT.</p>
+     </div>
+     <div class="registration-card canva-card">
+      <form id="registration-form">
+       <div class="registration-grid">
+        <div class="field full">
+         <label for="participant-name">Nama peserta <span class="required" aria-label="wajib">*</span></label><input id="participant-name" name="participant_name" class="canva-input" type="text" autocomplete="name" required>
+        </div>
+        <div id="current-form-field" class="field">
+         <label for="current-form">Tingkatan semasa. <span class="required" aria-label="wajib">*</span></label><select id="current-form" name="current_form" class="canva-dropdown" required><option value="">Sila pilih tingkatan</option><option>Tingkatan 1</option><option>Tingkatan 2</option><option>Tingkatan 3</option><option>Tingkatan 4</option><option>Tingkatan 5</option></select>
+        </div>
+        <div class="field">
+         <label for="school-name">Nama sekolah <span class="required" aria-label="wajib">*</span></label><input id="school-name" name="school_name" class="canva-input" type="text" required>
+        </div>
+        <div class="field">
+         <label for="parent-whatsapp">Nombor Whatsapp ibu/bapa <span class="required" aria-label="wajib">*</span></label><input id="parent-whatsapp" name="parent_whatsapp" class="canva-input" type="tel" inputmode="tel" autocomplete="tel" required>
+        </div>
+        <div class="field">
+         <label for="participant-whatsapp">Nombor whatsapp peserta (pelajar) <span class="required" aria-label="wajib">*</span></label><input id="participant-whatsapp" name="participant_whatsapp" class="canva-input" type="tel" inputmode="tel" required>
+        </div>
+        <div class="field full">
+         <label for="active-email">Email Active (gmail) <span class="required" aria-label="wajib">*</span></label><input id="active-email" name="active_email" class="canva-input" type="email" autocomplete="email" placeholder="Example : kimiyedu@gmail.com" aria-describedby="email-help email-example" required><span id="email-help" class="field-help">Sila masukkan email yang sah. Double Check sebelum Submit.</span><span id="email-example" class="field-help">Example : kimiyedu@gmail.com</span>
+        </div>
+        <div class="field full">
+         <label for="friend-code">KodeRakan <span class="optional">(pilihan)</span></label><input id="friend-code" name="friend_code" class="canva-input" type="text" aria-describedby="code-help"><span id="code-help" class="field-help">Abaikan ini sekiranya tiada kaitan.</span>
+        </div>
+        <section id="repeat-checkout" class="canva-panel" aria-labelledby="voucher-heading" hidden>
+         <p id="repeat-fixed-form" class="repeat-package-note">Tingkatan: <strong>Tingkatan 5</strong> (ditetapkan secara automatik)</p>
+         <h3 id="registration-package-heading">Pilih pakej <span class="required" aria-label="wajib">*</span></h3>
+         <div class="checkout-package-grid" role="radiogroup" aria-labelledby="registration-package-heading" aria-describedby="package-error">
+          <label class="checkout-choice canva-card" for="checkout-playback"><span class="checkout-choice-head"><input id="checkout-playback" class="canva-input" type="radio" name="repeat_package" value="PLAYBACK ONLY">PLAYBACK ONLY</span><strong>RM12.00</strong><small>Akses rakaman kelas · 4 sesi pembelajaran, 3 set trial dan bahan pembelajaran.</small></label> <label class="checkout-choice canva-card" for="checkout-live"><span class="checkout-choice-head"><input id="checkout-live" class="canva-input" type="radio" name="repeat_package" value="LIVE CLASS + PLAYBACK">LIVE CLASS + PLAYBACK</span><strong>RM15.00</strong><small>4 sesi LIVE, rakaman playback, 3 set trial, bahan pembelajaran dan interaksi bersama pengajar.</small></label>
+         </div>
+         <p id="package-error" class="package-error" role="alert" aria-live="polite"></p>
+         <p id="checkout-package" class="repeat-package-note" role="status">Pakej belum dipilih. Sila pilih pakej untuk meneruskan.</p>
+         <h3 id="voucher-heading">VOUCHER</h3>
+         <div class="voucher-row">
+          <div class="field">
+           <label for="voucher-code">Kod voucher</label><input id="voucher-code" class="canva-input" type="text" autocomplete="off" aria-describedby="voucher-status">
+          </div>
+          <button id="verify-voucher" class="voucher-button canva-button" type="button">Sahkan Kod</button><button id="remove-voucher" class="voucher-button canva-button" type="button" hidden>Buang Kod</button>
+         </div>
+         <p id="voucher-status" class="voucher-status" role="status" aria-live="polite"></p>
+         <dl class="total-lines">
+          <div>
+           <dt>Harga asal</dt>
+           <dd id="base-price">RM0.00</dd>
+          </div>
+          <div>
+           <dt>Diskaun voucher</dt>
+           <dd id="voucher-discount">RM0.00</dd>
+          </div>
+          <div class="grand-total">
+           <dt>Grand Total</dt>
+           <dd id="grand-total">RM0.00</dd>
+          </div>
+         </dl>
+        </section>
+       </div>
+       <button id="registration-submit" class="submit-button canva-button" type="submit">SUBMIT</button>
+       <p id="registration-status" class="form-status" role="alert" aria-live="polite"></p>
+      </form>
+      <div id="registration-success" class="registration-success canva-panel" role="status" tabindex="-1" hidden>
+       <h3>Maklumat pendaftaran diterima</h3>
+       <p id="registration-next-description">Butiran pendaftaran anda telah diterima. Arahan pembayaran akan dipaparkan pada langkah seterusnya.</p>
+       <a id="payment-next" class="next-button canva-button" href="#pembayaran">NEXT → PEMBAYARAN</a>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section id="pembayaran" class="payment canva-section" aria-labelledby="payment-title" hidden>
+    <div class="wrap payment-wrap">
+     <div class="payment-intro">
+      <p class="section-label">Langkah seterusnya · Pembayaran seminar</p>
+      <h2 id="payment-title">PEMBAYARAN</h2>
+      <p>Pilih salah satu kaedah pembayaran di bawah.</p>
+     </div>
+     <div id="repeat-payment-summary" class="payment-card canva-card" aria-labelledby="repeat-payment-heading" style="margin-bottom:24px" hidden>
+      <h3 id="repeat-payment-heading">MATH MASTERCLASS: REPEAT SPM EDITION</h3>
+      <p>Tingkatan 5 · <strong id="payment-package"></strong></p>
+      <dl class="total-lines">
+       <div>
+        <dt>Harga Asal</dt>
+        <dd id="payment-base"></dd>
+       </div>
+       <div id="payment-voucher-row" hidden>
+        <dt>Kod voucher disahkan</dt>
+        <dd id="payment-voucher"></dd>
+       </div>
+       <div>
+        <dt>Diskaun Voucher</dt>
+        <dd id="payment-discount"></dd>
+       </div>
+       <div class="grand-total">
+        <dt>Grand Total</dt>
+        <dd id="payment-total"></dd>
+       </div>
+      </dl>
+     </div>
+     <div class="payment-grid">
+      <article class="payment-card canva-card">
+       <div class="payment-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+         <path d="M3 10h18M5 10v9m5-9v9m4-9v9m5-9v9M2 21h20M12 3 2 8h20L12 3Z" />
+        </svg>
+       </div>
+       <h3>TRANSFER FUNDS</h3>
+       <p class="bank-name">MAYBANK</p>
+       <p class="bank-detail">NO ACC : 163046238117</p>
+       <p class="bank-detail">NAMA : HARTINI BINTI JUSOH</p>
+       <p id="payment-amount-note" class="payment-note">Sila pindahkan yuran seminar sebanyak <strong>RM25</strong> ke akaun Maybank di atas.</p>
+       <p id="repeat-payment-amount-note" class="payment-note" hidden>Sila pindahkan <strong id="repeat-transfer-total"></strong> ke akaun Maybank di atas.</p>
+      </article>
+      <article class="payment-card canva-card">
+       <div class="payment-icon tng" aria-hidden="true">
+        TNG
+        <br>
+        eWallet
+       </div>
+       <h3>TOUCH ’N GO EWALLET</h3>
+       <img id="touch-n-go-qr" class="qr-image canva-image" src="_assets/MAHdIoNBPG8/1" alt="Kod QR Touch ’n Go eWallet untuk pembayaran kepada Muhammad Muslim Hakimi Bin Mohd Amran" loading="lazy">
+       <p class="payment-note">Imbas kod QR di atas untuk membuat pembayaran yuran seminar.</p>
+      </article>
+     </div>
+     <p class="payment-bottom canva-banner">Selepas membuat pembayaran, simpan bukti pembayaran untuk langkah seterusnya.</p>
+     <div class="payment-actions">
+      <a id="payment-back" class="payment-back canva-link" href="#pendaftaran">← Kembali ke pendaftaran</a> <button id="choose-payment" class="submit-button canva-button" type="button" style="margin-top:0">SETERUSNYA → UPLOAD RESIT</button>
+     </div>
+    </div>
+   </section>
+   <section id="upload-resit" class="receipt-step canva-section" aria-labelledby="receipt-title" hidden>
+    <div class="wrap step-wrap">
+     <div class="step-intro">
+      <p class="section-label">Langkah akhir · Bukti pembayaran</p>
+      <h2 id="receipt-title">UPLOAD RESIT PEMBAYARAN</h2>
+      <p>Masukkan ID Registration anda ke dalam Google Form bersama resit pembayaran.</p>
+     </div>
+     <div class="step-card canva-card">
+      <div class="registration-id-box canva-panel">
+       <p id="receipt-program" class="program-context canva-tag"></p>
+       <p id="receipt-package" class="repeat-package-note" hidden></p>
+       <p id="receipt-total" class="repeat-package-note" hidden></p>
+       <p class="registration-id-label">ID REGISTRATION</p>
+       <p id="registration-id" class="registration-id-value" aria-live="polite"></p>
+       <button id="copy-id" class="copy-id canva-button" type="button">COPY ID</button>
+       <p id="copy-status" class="field-help" role="status" aria-live="polite"></p>
+      </div>
+      <p>ID Registration ini mesti dimasukkan ke dalam Google Form bersama resit pembayaran.</p>
+      <ol class="receipt-instructions canva-list">
+       <li>Salin ID Registration anda.</li>
+       <li>Tekan butang UPLOAD RESIT DI GOOGLE FORM.</li>
+       <li>Masukkan ID Registration ini ke dalam Google Form dan upload bukti pembayaran.</li>
+       <li>Pastikan borang Google Form dihantar sehingga selesai.</li>
+      </ol>
+      <div class="receipt-actions">
+       <a id="google-form-link" class="upload-link canva-button" href="https://forms.gle/8fWE3xjSXN1CUY6y8" target="_blank" rel="noopener noreferrer">UPLOAD RESIT DI GOOGLE FORM</a> <button id="receipt-submit" class="submit-button canva-button" type="button">SAYA TELAH UPLOAD RESIT</button>
+      </div>
+      <div id="receipt-confirmation" class="confirmation-panel canva-panel" hidden>
+       <p>Adakah anda pasti Google Form telah dihantar sehingga selesai? Laman ini tidak dapat mengesahkan penghantaran Google Form.</p>
+       <div class="confirmation-actions">
+        <button id="confirm-receipt" class="confirm-yes canva-button" type="button">YA, SAYA TELAH HANTAR</button><button id="cancel-receipt" class="confirm-no canva-button" type="button">BELUM, KEMBALI</button>
+       </div>
+      </div>
+      <p id="receipt-status" class="form-status" role="alert" aria-live="polite"></p>
+      <div id="receipt-help" class="receipt-help canva-banner">
+       <p>Jika anda ada masalah untuk upload resit, sila hubungi admin segera</p>
+       <p>Admin Zarif : 01133071037</p>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section id="kejayaan" class="final-success canva-section" aria-labelledby="success-title" hidden>
+    <div class="wrap step-wrap">
+     <div class="step-card canva-card">
+      <h2 id="success-title" class="success-heading" tabindex="-1">REGISTRATION SUCCESSFULLY SUBMITTED !</h2>
+      <p>Alhamdulillah! Terima kasih kerana memilih SEMINAR MATH MASTERCLASS.</p>
+      <p id="success-description">Butiran pendaftaran anda telah dihantar dan anda telah diarahkan untuk upload resit melalui Google Form. Laman ini tidak dapat mengesahkan penghantaran Google Form. Anda kini selangkah lebih dekat untuk memulakan pembelajaran lebih awal.</p>
+      <h3>What’s Next ?</h3>
+      <ol class="success-list canva-list">
+       <li>1. Admin akan menyemak dan mengesahkan pembayaran anda.</li>
+       <li>2. Maklumat kelas serta pautan penyertaan akan diberikan melalui WhatsApp</li>
+       <li>3. Pastikan anda mengikuti perkembangan terkini berkaitan seminar</li>
+       <li>4. Admin akan masukkan peserta ke dalam group dalam masa terdekat.</li>
+      </ol>
+      <p>Sekiranya anda ada apa-apa masalah. Sila hubungi admin :</p>
+      <p>Admin Zarif - 01133071037</p>
+      <div class="success-footer">
+       <p>Thank you for being part of this journey.</p>
+       <p>See you in class !</p>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section id="pertanyaan" class="closing canva-section" aria-labelledby="contact-title">
+    <div class="wrap">
+     <p class="section-label" style="color:#ffd75c">Pertanyaan lanjut</p>
+     <h2 id="contact-title">Ada soalan tentang seminar ini?</h2>
+     <p style="color:#dbe7ff;text-align:center;letter-spacing:0.002em;font-family:'YAD1aU3sLnI,0'"><canva-richtext style="display:contents"><span style="font-size:17px;line-height:1.6;line-height:round(down, 1.6em, 1px)"><span style="font-kerning:normal">WHATSAPP</span></span> 
+       <br> 
+       <span style="direction:ltr;font-size:29.3333px;line-height:1.6;line-height:round(down, 1.6em, 1px)"><i><span style="font-weight:700;font-kerning:normal">+60 11-3307 1037</span></i></span></canva-richtext></p>
+    </div>
+   </section>
+  </main>
+  <footer class="canva-footer">
+   <div class="wrap footer-row">
+    <span>SEMINAR MATH MASTERCLASS</span> <span style="color:#b8c8e8;letter-spacing:0.001em;font-size:13px;line-height:1.6;line-height:round(down, 1.6em, 1px);font-family:'YAD1aU3sLnI,0'"><canva-richtext style="display:contents"><span style="font-kerning:normal">Advanced Mathematics Learning ·</span><span style="white-space:pre-wrap;font-kerning:normal"> </span> 
+      <br> 
+      <span style="text-align:start;direction:ltr"><span style="font-kerning:normal">20 DISEMBER 2026 - 2 JANUARI 2027</span></span></canva-richtext></span>
+   </div>
+  </footer>
+  <script>
+   const programNames = {repeat:'MATH MASTERCLASS · REPEAT EDITION · TINGKATAN 5',advanced:'MATH MASTERCLASS · ADVANCED LEARNING · TINGKATAN 1–4'};
+   let selectedProgram = null;
+   const picker = document.getElementById('pilih-program');
+   const switchbar = document.getElementById('program-switchbar');
+   const advancedSections = ['utama','tentang','advanced-timetable','manfaat','yuran','footage','feedback'];
+   const repeatSection = document.getElementById('repeat-edition');
+   document.querySelectorAll('.program-option').forEach(button => button.addEventListener('click', () => {
+    selectedProgram = button.dataset.program;
+    document.querySelectorAll('.program-option').forEach(option => {option.classList.toggle('selected',option === button);option.setAttribute('aria-pressed',String(option === button));});
+    picker.hidden = true;
+    document.body.classList.add('program-active');
+    document.body.classList.toggle('program-repeat',selectedProgram === 'repeat');
+    switchbar.hidden = false;
+    document.getElementById('program-switch-label').textContent = programNames[selectedProgram];
+    document.getElementById('registration-program').textContent = programNames[selectedProgram];
+    document.getElementById('receipt-program').textContent = programNames[selectedProgram];
+    advancedSections.forEach(id => document.getElementById(id).hidden = selectedProgram !== 'advanced');
+    repeatSection.hidden = selectedProgram !== 'repeat';
+    document.getElementById('pertanyaan').hidden = false;
+    document.getElementById('pendaftaran').hidden = false;
+    const formSelect = document.getElementById('current-form');
+    Array.from(formSelect.options).forEach(option => {if(option.value) option.hidden = selectedProgram === 'repeat' ? option.value !== 'Tingkatan 5' : option.value === 'Tingkatan 5';});
+    formSelect.value = selectedProgram === 'repeat' ? 'Tingkatan 5' : '';
+    document.getElementById('current-form-field').hidden = selectedProgram === 'repeat';
+    document.getElementById('repeat-checkout').hidden = selectedProgram !== 'repeat';
+    document.getElementById('pembayaran').hidden = true;
+    document.getElementById('upload-resit').hidden = true;
+    document.getElementById('kejayaan').hidden = true;
+    document.getElementById('registration-form').hidden = false;
+    document.getElementById('registration-success').hidden = true;
+    document.getElementById('payment-amount-note').hidden = selectedProgram === 'repeat';
+    document.getElementById('repeat-payment-amount-note').hidden = selectedProgram !== 'repeat';
+    document.getElementById('repeat-payment-summary').hidden = selectedProgram !== 'repeat';
+    selectedPackage = null;
+    packageCards.forEach(card => card.setAttribute('aria-pressed','false'));
+    document.querySelectorAll('input[name="repeat_package"]').forEach(radio => radio.checked = false);
+    document.getElementById('package-error').textContent = '';
+    document.getElementById('repeat-register').hidden = true;
+    document.getElementById('package-status').textContent = 'Pilih pakej untuk meneruskan pendaftaran.';
+    document.getElementById('registration-package').hidden = selectedProgram !== 'repeat';
+    document.getElementById('registration-package').textContent = '';
+    document.getElementById('receipt-package').hidden = selectedProgram !== 'repeat';
+    document.getElementById('payment-next').textContent = 'NEXT → PEMBAYARAN';
+    document.getElementById('registration-next-description').textContent = 'Butiran pendaftaran anda telah diterima. Arahan pembayaran akan dipaparkan pada langkah seterusnya.';
+    document.getElementById('success-description').textContent = selectedProgram === 'repeat' ? 'Butiran pendaftaran anda telah dihantar. Sila pastikan resit dimuat naik melalui Google Form bersama ID Registration. Laman ini tidak dapat mengesahkan penghantaran Google Form.' : 'Butiran pendaftaran anda telah dihantar dan anda telah diarahkan untuk upload resit melalui Google Form. Laman ini tidak dapat mengesahkan penghantaran Google Form. Anda kini selangkah lebih dekat untuk memulakan pembelajaran lebih awal.';
+    pendingRegistration = null; registrationId = null; repeatRegistrationSaved = false;
+    document.getElementById('registration-form').reset();
+    if (selectedProgram === 'repeat') formSelect.value = 'Tingkatan 5';
+    validatedVoucher = '';
+    document.getElementById('voucher-status').textContent = '';
+    document.getElementById('voucher-status').removeAttribute('data-valid');
+    document.getElementById('remove-voucher').hidden = true;
+    updateRepeatTotal();
+    document.getElementById('registration-status').textContent = '';
+    (selectedProgram === 'repeat' ? repeatSection : document.getElementById('utama')).scrollIntoView({behavior:'smooth',block:'start'});
+   }));
+   document.getElementById('change-program').addEventListener('click', () => {
+    selectedProgram = null;
+    document.body.classList.remove('program-active','program-repeat');
+    switchbar.hidden = true;
+    picker.hidden = false;
+    document.querySelectorAll('main > section:not(#pilih-program)').forEach(section => section.hidden = true);
+    picker.scrollIntoView({behavior:'smooth',block:'start'});
+    document.getElementById('choose-repeat').focus();
+   });
+   const aboutRevealItems = document.querySelectorAll('#tentang .about-reveal');
+   if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const aboutObserver = new IntersectionObserver((entries, observer) => {
+     entries.forEach(entry => {
+      if (entry.isIntersecting) {
+       entry.target.classList.add('is-visible');
+       observer.unobserve(entry.target);
+      }
+     });
+    }, {threshold: 0.12});
+    aboutRevealItems.forEach(item => aboutObserver.observe(item));
+   } else {
+    aboutRevealItems.forEach(item => item.classList.add('is-visible'));
+   }
+   let selectedPackage = null;
+   let validatedVoucher = '';
+   const repeatPrices = {'PLAYBACK ONLY':12,'LIVE CLASS + PLAYBACK':15};
+   const money = value => 'RM' + value.toFixed(2);
+   function updateRepeatTotal() {
+    const base = repeatPrices[selectedPackage] || 0;
+    const discount = validatedVoucher && base ? 2 : 0;
+    document.getElementById('base-price').textContent = money(base);
+    document.getElementById('voucher-discount').textContent = money(discount);
+    document.getElementById('grand-total').textContent = money(Math.max(0,base-discount));
+    document.getElementById('checkout-package').textContent = selectedPackage ? 'Pakej dipilih: ' + selectedPackage : 'Pakej belum dipilih. Sila pilih pakej di bahagian atas.';
+   }
+   const voucherInput = document.getElementById('voucher-code');
+   const voucherStatus = document.getElementById('voucher-status');
+   voucherInput.addEventListener('input', () => {
+    validatedVoucher = '';
+    voucherStatus.textContent = '';
+    voucherStatus.removeAttribute('data-valid');
+    document.getElementById('remove-voucher').hidden = true;
+    updateRepeatTotal();
+   });
+   document.getElementById('verify-voucher').addEventListener('click', () => {
+    const raw = voucherInput.value;
+    validatedVoucher = raw.trim().toUpperCase() === 'KIMIYTIPAK' ? 'KIMIYTIPAK' : '';
+    voucherStatus.textContent = validatedVoucher ? 'Kod voucher sah. Potongan RM2.00.' : 'Kod voucher tidak sah. Tiada potongan diberikan.';
+    voucherStatus.dataset.valid = String(Boolean(validatedVoucher));
+    document.getElementById('remove-voucher').hidden = !validatedVoucher;
+    updateRepeatTotal();
+   });
+   document.getElementById('remove-voucher').addEventListener('click', () => {
+    validatedVoucher = '';
+    voucherInput.value = '';
+    voucherStatus.textContent = 'Voucher dibuang. Tiada potongan diberikan.';
+    voucherStatus.dataset.valid = 'false';
+    document.getElementById('remove-voucher').hidden = true;
+    updateRepeatTotal();
+    voucherInput.focus();
+   });
+   const packageCards = document.querySelectorAll('.package-card');
+   function choosePackage(value) {
+    if (!Object.prototype.hasOwnProperty.call(repeatPrices,value)) return;
+    selectedPackage = value;
+    packageCards.forEach(item => item.setAttribute('aria-pressed', String(item.dataset.package === value)));
+    document.querySelectorAll('input[name="repeat_package"]').forEach(radio => radio.checked = radio.value === value);
+    document.getElementById('package-error').textContent = '';
+    document.getElementById('package-status').textContent = 'Pakej dipilih: ' + selectedPackage;
+    document.getElementById('repeat-register').hidden = false;
+    document.getElementById('registration-package').textContent = 'Pakej dipilih: ' + selectedPackage + ' · Harga asal ' + money(repeatPrices[selectedPackage]);
+    updateRepeatTotal();
+   }
+   packageCards.forEach(card => card.addEventListener('click', () => choosePackage(card.dataset.package)));
+   document.querySelectorAll('input[name="repeat_package"]').forEach(radio => radio.addEventListener('change', () => choosePackage(radio.value)));
+   const repeatReveals = document.querySelectorAll('.repeat-page .reveal');
+   if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const repeatObserver = new IntersectionObserver((entries, observer) => entries.forEach(entry => {if(entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target);}}), {threshold:0.08});
+    repeatReveals.forEach(item => repeatObserver.observe(item));
+   } else repeatReveals.forEach(item => item.classList.add('is-visible'));
+   const registrationForm = document.getElementById('registration-form');
+   const registrationStatus = document.getElementById('registration-status');
+   const registrationSubmit = document.getElementById('registration-submit');
+   const registrationSuccess = document.getElementById('registration-success');
+   const paymentSection = document.getElementById('pembayaran');
+   const receiptSection = document.getElementById('upload-resit');
+   const receiptStatus = document.getElementById('receipt-status');
+   const usedRegistrationIds = new Set();
+   let registrationId = null;
+   function generateRegistrationId() {
+    const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+    let id;
+    do {
+     const values = new Uint32Array(6);
+     crypto.getRandomValues(values);
+     id = (selectedProgram === 'repeat' ? 'MM-REPEAT-' : 'MM-ADVANCED-') + Array.from(values, value => alphabet[value % alphabet.length]).join('');
+    } while (usedRegistrationIds.has(id));
+    usedRegistrationIds.add(id);
+    return id;
+   }
+   const promotionalSections = [...document.querySelectorAll('main > section')].filter(section => !['pendaftaran','pembayaran','upload-resit','kejayaan'].includes(section.id));
+   document.getElementById('payment-next').addEventListener('click', function(event) {
+    event.preventDefault();
+    if (!pendingRegistration || (selectedProgram === 'repeat' && (!registrationId || !repeatRegistrationSaved || !pendingRegistration.package || !repeatPrices[pendingRegistration.package] || pendingRegistration.grand_total !== money(repeatPrices[pendingRegistration.package] - (pendingRegistration.voucher_code ? 2 : 0))))) return;
+    if (selectedProgram === 'repeat') {
+     document.getElementById('payment-package').textContent = pendingRegistration.package;
+     document.getElementById('payment-base').textContent = pendingRegistration.base_price;
+     document.getElementById('payment-discount').textContent = pendingRegistration.voucher_discount;
+     document.getElementById('payment-voucher-row').hidden = !pendingRegistration.voucher_code;
+     document.getElementById('payment-voucher').textContent = pendingRegistration.voucher_code;
+     document.getElementById('payment-total').textContent = pendingRegistration.grand_total;
+     document.getElementById('repeat-transfer-total').textContent = pendingRegistration.grand_total;
+     document.getElementById('receipt-package').textContent = 'Tingkatan 5 · Pakej dipilih: ' + pendingRegistration.package + ' · Harga asal: ' + pendingRegistration.base_price;
+     document.getElementById('receipt-total').hidden = false;
+     document.getElementById('receipt-total').textContent = 'Voucher: ' + (pendingRegistration.voucher_code || 'Tiada') + ' · Diskaun voucher: ' + pendingRegistration.voucher_discount + ' · Grand Total: ' + pendingRegistration.grand_total;
+    }
+    promotionalSections.forEach(section => section.hidden = true);
+    document.getElementById('pendaftaran').hidden = true;
+    paymentSection.hidden = false;
+    paymentSection.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth',block:'start'});
+   });
+   document.getElementById('payment-back').addEventListener('click', function() {
+    paymentSection.hidden = true;
+    document.getElementById('pendaftaran').hidden = false;
+    if (selectedProgram === 'repeat' && repeatRegistrationSaved) {
+     registrationForm.hidden = true;
+     registrationSuccess.hidden = false;
+    }
+   });
+   document.getElementById('choose-payment').addEventListener('click', function() {
+    if (!pendingRegistration || (selectedProgram === 'repeat' && !repeatRegistrationSaved)) return;
+    if (!registrationId) registrationId = generateRegistrationId();
+    pendingRegistration.registration_id = registrationId;
+    document.getElementById('registration-id').textContent = registrationId;
+    paymentSection.hidden = true;
+    receiptSection.hidden = false;
+    receiptSection.scrollIntoView({behavior:'smooth',block:'start'});
+   });
+   let copyStatusTimer;
+   document.getElementById('copy-id').addEventListener('click', function() {
+    const id = document.getElementById('registration-id').textContent.trim();
+    const status = document.getElementById('copy-status');
+    clearTimeout(copyStatusTimer);
+    if (!id) {
+     status.textContent = 'ID belum tersedia. Sila cuba sebentar lagi.';
+     return;
+    }
+    const field = document.createElement('textarea');
+    field.value = id;
+    field.setAttribute('readonly', '');
+    field.style.position = 'fixed';
+    field.style.left = '-9999px';
+    document.body.appendChild(field);
+    field.focus();
+    field.select();
+    field.setSelectionRange(0, field.value.length);
+    let copied = false;
+    try { copied = document.execCommand('copy'); } catch (error) { copied = false; }
+    field.remove();
+    status.textContent = copied ? 'ID berjaya disalin' : 'Salinan gagal. Sila salin ID yang dipaparkan secara manual.';
+    if (copied) copyStatusTimer = setTimeout(() => { status.textContent = ''; }, 3500);
+   });
+   const receiptSubmit = document.getElementById('receipt-submit');
+   const confirmation = document.getElementById('receipt-confirmation');
+   receiptSubmit.addEventListener('click', function() {
+    receiptStatus.textContent = '';
+    confirmation.hidden = false;
+    document.getElementById('confirm-receipt').focus();
+   });
+   document.getElementById('cancel-receipt').addEventListener('click', function() {
+    confirmation.hidden = true;
+    receiptSubmit.focus();
+   });
+   document.getElementById('confirm-receipt').addEventListener('click', async function(event) {
+    const control = event.currentTarget;
+    if (!pendingRegistration || !registrationId || !registrationReady) {
+     receiptStatus.textContent = 'Pendaftaran belum sedia. Sila cuba semula sebentar lagi.';
+     return;
+    }
+    receiptStatus.textContent = 'Menghantar butiran pendaftaran…';
+    control.disabled = true;
+    control.textContent = 'MEMPROSES…';
+    try {
+     const result = selectedProgram === 'repeat' && repeatRegistrationSaved ? {isOk:true} : await window.dataSdk.create(pendingRegistration);
+     if (!result.isOk) {
+      receiptStatus.textContent = 'Tidak dapat mengesahkan penyimpanan butiran pendaftaran. Sila semak dengan admin sebelum mencuba lagi.';
+      return;
+     }
+     pendingRegistration = null;
+     receiptSection.hidden = true;
+     document.getElementById('kejayaan').hidden = false;
+     document.getElementById('kejayaan').scrollIntoView({behavior:'smooth',block:'start'});
+     document.getElementById('success-title').focus();
+    } catch (error) {
+     receiptStatus.textContent = 'Pendaftaran tidak dapat diproses. Sila cuba semula.';
+    } finally {
+     control.disabled = false;
+     control.textContent = 'YA, SAYA TELAH HANTAR';
+    }
+   });
+   let pendingRegistration = null;
+   let repeatRegistrationSaved = false;
+   let registrationReady = false;
+   (async function initializeRegistration() {
+    try {
+     if (!window.dataSdk) throw new Error('unavailable');
+     const result = await window.dataSdk.init({onDataChanged() {}});
+     if (!result.isOk) throw new Error('initialization failed');
+     registrationReady = true;
+    } catch (error) {
+     registrationStatus.textContent = 'Borang belum dapat disambungkan. Sila cuba semula sebentar lagi.';
+    }
+   })();
+   registrationForm.addEventListener('submit', async function(event) {
+    event.preventDefault();
+    registrationStatus.textContent = '';
+    if (selectedProgram === 'repeat' && (!selectedPackage || !document.querySelector('input[name="repeat_package"]:checked'))) {
+     document.getElementById('package-error').textContent = 'Sila pilih pakej terlebih dahulu';
+     document.getElementById('repeat-checkout').scrollIntoView({behavior:'smooth',block:'center'});
+     document.getElementById('checkout-playback').focus();
+     return;
+    }
+    if (!registrationForm.reportValidity()) return;
+    if (!registrationReady) {
+     registrationStatus.textContent = 'Borang belum sedia. Sila cuba semula sebentar lagi.';
+     return;
+    }
+    registrationSubmit.disabled = true;
+    registrationSubmit.textContent = 'Menghantar…';
+    const values = new FormData(registrationForm);
+    const record = {
+     participant_name: String(values.get('participant_name')).trim(),
+     current_form: String(values.get('current_form')).trim(),
+     school_name: String(values.get('school_name')).trim(),
+     parent_whatsapp: String(values.get('parent_whatsapp')).trim(),
+     participant_whatsapp: String(values.get('participant_whatsapp')).trim(),
+     active_email: String(values.get('active_email')).trim(),
+     friend_code: String(values.get('friend_code')).trim(),
+     program: selectedProgram === 'repeat' ? 'MATH MASTERCLASS: REPEAT SPM EDITION — Tingkatan 5' : selectedProgram === 'advanced' ? 'MATH MASTERCLASS: ADVANCED LEARNING — Tingkatan 1–4' : '',
+     program_category: selectedProgram === 'repeat' ? '01 · REPEAT SPM EDITION · TINGKATAN 5' : selectedProgram === 'advanced' ? '02 · ADVANCED LEARNING · TINGKATAN 1–4' : '',
+     package: selectedProgram === 'repeat' ? selectedPackage || '' : '',
+     ...(selectedProgram === 'repeat' ? {
+      base_price: money(repeatPrices[selectedPackage] || 0),
+      voucher_code: validatedVoucher,
+      voucher_discount: money(validatedVoucher ? 2 : 0),
+      grand_total: money(Math.max(0,(repeatPrices[selectedPackage] || 0)-(validatedVoucher ? 2 : 0)))
+     } : {})
+    };
+    if (selectedProgram === 'repeat' && (!Object.prototype.hasOwnProperty.call(repeatPrices, selectedPackage) || record.grand_total !== document.getElementById('grand-total').textContent || !Number.isFinite(repeatPrices[selectedPackage]))) {
+     registrationStatus.textContent = 'Sila pilih pakej dan semak jumlah sebelum mendaftar.';
+     registrationSubmit.disabled = false; registrationSubmit.textContent = 'SUBMIT'; return;
+    }
+    if (!selectedProgram || (selectedProgram === 'repeat' && record.current_form !== 'Tingkatan 5') || (selectedProgram === 'advanced' && record.current_form === 'Tingkatan 5')) {
+     registrationStatus.textContent = 'Sila pilih program yang sepadan dengan tingkatan anda.';
+     registrationSubmit.disabled = false; registrationSubmit.textContent = 'SUBMIT'; return;
+    }
+    if (Object.entries(record).some(([key, value]) => key !== 'friend_code' && key !== 'package' && key !== 'voucher_code' && !value)) {
+     registrationStatus.textContent = 'Sila lengkapkan semua ruangan wajib.';
+     registrationSubmit.disabled = false;
+     registrationSubmit.textContent = 'SUBMIT';
+     return;
+    }
+    try {
+     if (selectedProgram === 'repeat') {
+      registrationId = generateRegistrationId();
+      record.registration_id = registrationId;
+      const result = await window.dataSdk.create(record);
+      if (!result.isOk) {
+       registrationStatus.textContent = 'Tidak dapat mengesahkan penyimpanan pendaftaran. Sila semak dengan admin sebelum mencuba lagi.';
+       return;
+      }
+      repeatRegistrationSaved = true;
+      document.getElementById('registration-id').textContent = registrationId;
+     }
+     pendingRegistration = record;
+     registrationForm.hidden = true;
+     registrationSuccess.hidden = false;
+     registrationSuccess.focus();
+    } catch (error) {
+     registrationStatus.textContent = 'Pendaftaran tidak dapat disahkan. Sila semak semula kemudian sebelum cuba lagi.';
+    } finally {
+     registrationSubmit.disabled = false;
+     registrationSubmit.textContent = 'SUBMIT';
+    }
+   });
+  </script>
+ </body>
+</html>
